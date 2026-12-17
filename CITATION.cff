@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use TEA-Mem in your research, please cite the paper below."
+title: "TEA-Mem: Temporal-Evidence Anchored Memory for Long-Horizon Conversational Agents"
+type: software
+authors:
+  - family-names: "Feng"
+    given-names: "Yuson"
+  - family-names: "Li"
+    given-names: "Hanxiao"
+license: MIT
+date-released: 2026-12-17
+repository-code: "https://github.com/MinusGod/TEA-Mem"
+preferred-citation:
+  type: article
+  title: "TEA-Mem: Temporal-Evidence Anchored Memory for Long-Horizon Conversational Agents"
+  authors:
+    - family-names: "Feng"
+      given-names: "Yuson"
+    - family-names: "Li"
+      given-names: "Hanxiao"
+  year: 2026
+  journal: "arXiv preprint arXiv:XXXX.XXXXX"

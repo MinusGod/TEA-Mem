@@ -1,0 +1,74 @@
+{
+ "full": {
+  "bytype": {
+   "single-session-user": 0.9,
+   "single-session-assistant": 1.0,
+   "single-session-preference": 0.6,
+   "multi-session": 0.8,
+   "temporal-reasoning": 0.6,
+   "knowledge-update": 0.8
+  },
+  "overall": 0.7833333333333333,
+  "n": 60
+ },
+ "rag": {
+  "bytype": {
+   "single-session-user": 0.8,
+   "single-session-assistant": 0.9,
+   "single-session-preference": 0.5,
+   "multi-session": 0.4,
+   "temporal-reasoning": 0.5,
+   "knowledge-update": 0.8
+  },
+  "overall": 0.65,
+  "n": 60
+ },
+ "sessionrag": {
+  "bytype": {
+   "single-session-user": 0.9,
+   "single-session-assistant": 1.0,
+   "single-session-preference": 0.7,
+   "multi-session": 0.0,
+   "temporal-reasoning": 0.3,
+   "knowledge-update": 0.4
+  },
+  "overall": 0.55,
+  "n": 60
+ },
+ "teamem": {
+  "bytype": {
+   "single-session-user": 0.9,
+   "single-session-assistant": 0.5,
+   "single-session-preference": 0.7,
+   "multi-session": 0.5,
+   "temporal-reasoning": 0.8,
+   "knowledge-update": 0.9
+  },
+  "overall": 0.7166666666666667,
+  "n": 60
+ },
+ "teamem_v4_q_norelpack": {
+  "bytype": {
+   "single-session-user": 0.9,
+   "single-session-assistant": 0.4,
+   "single-session-preference": 0.7,
+   "multi-session": 0.5,
+   "temporal-reasoning": 0.8,
+   "knowledge-update": 0.9
+  },
+  "overall": 0.7,
+  "n": 60
+ },
+ "teamem_v4_q": {
+  "bytype": {
+   "single-session-user": 0.9,
+   "single-session-assistant": 1.0,
+   "single-session-preference": 0.7,
+   "multi-session": 0.5,
+   "temporal-reasoning": 0.8,
+   "knowledge-update": 0.9
+  },
+  "overall": 0.8,
+  "n": 60
+ }
+}

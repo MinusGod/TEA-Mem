@@ -1,0 +1,41 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large experiment caches, checkpoints, and run logs
+results/llm_cache/
+results/memory/
+results/raw/**/*.ckpt
+results/*.txt
+results/*.bak
+results/table_*.md
+results/table_*.tex
+
+# Third-party benchmark raw datasets (downloaded via scripts/download_data.sh)
+data/locomo10.json
+data/longmemeval_s_cleaned.json
+data/split.json
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz

@@ -1,0 +1,87 @@
+{
+ "amem": {
+  "n": 622,
+  "overall_1_4": 0.5876494023904383,
+  "adversarial": 0.95,
+  "bycat": {
+   "multi-hop": 0.4666666666666667,
+   "temporal": 0.5916666666666667,
+   "open-domain": 0.3225806451612903,
+   "single-hop": 0.74,
+   "adversarial": 0.95
+  },
+  "f1_1_4": 0.3998232441652125,
+  "avg_ctx_words": 641.4019292604502,
+  "avg_prompt_tokens": 976.250803858521,
+  "build_tokens": 3622245,
+  "query_llm_tokens": 0
+ },
+ "mem0": {
+  "n": 622,
+  "overall_1_4": 0.5418326693227091,
+  "adversarial": 0.9666666666666667,
+  "bycat": {
+   "multi-hop": 0.5583333333333333,
+   "temporal": 0.5416666666666666,
+   "open-domain": 0.27419354838709675,
+   "single-hop": 0.615,
+   "adversarial": 0.9666666666666667
+  },
+  "f1_1_4": 0.3708192611534135,
+  "avg_ctx_words": 137.0048231511254,
+  "avg_prompt_tokens": 302.88263665594855,
+  "build_tokens": 3215329,
+  "query_llm_tokens": 0
+ },
+ "rag": {
+  "n": 622,
+  "overall_1_4": 0.50199203187251,
+  "adversarial": 0.9666666666666667,
+  "bycat": {
+   "multi-hop": 0.5,
+   "temporal": 0.39166666666666666,
+   "open-domain": 0.1774193548387097,
+   "single-hop": 0.67,
+   "adversarial": 0.9666666666666667
+  },
+  "f1_1_4": 0.3385577833332312,
+  "avg_ctx_words": 351.46784565916397,
+  "avg_prompt_tokens": 719.6334405144695,
+  "build_tokens": 0,
+  "query_llm_tokens": 0
+ },
+ "sessionrag": {
+  "n": 622,
+  "overall_1_4": 0.4760956175298805,
+  "adversarial": 0.975,
+  "bycat": {
+   "multi-hop": 0.4666666666666667,
+   "temporal": 0.4166666666666667,
+   "open-domain": 0.22580645161290322,
+   "single-hop": 0.595,
+   "adversarial": 0.975
+  },
+  "f1_1_4": 0.3153743444682344,
+  "avg_ctx_words": 2041.6993569131832,
+  "avg_prompt_tokens": 2896.8536977491963,
+  "build_tokens": 0,
+  "query_llm_tokens": 0
+ },
+ "teamem_v4": {
+  "n": 622,
+  "overall_1_4": 0.6852589641434262,
+  "adversarial": 0.9333333333333333,
+  "bycat": {
+   "multi-hop": 0.6166666666666667,
+   "temporal": 0.6583333333333333,
+   "open-domain": 0.2903225806451613,
+   "single-hop": 0.865,
+   "adversarial": 0.9333333333333333
+  },
+  "f1_1_4": 0.48392344542464216,
+  "avg_ctx_words": 1457.2379421221865,
+  "avg_prompt_tokens": 2285.8424437299036,
+  "build_tokens": 2119914,
+  "query_llm_tokens": 88392
+ }
+}

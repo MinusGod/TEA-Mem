@@ -1,0 +1,972 @@
+{
+ "counts": {
+  "teamem_beats_all4_compression": 55,
+  "teamem_beats_full": 132,
+  "teamem_beats_sessionrag_multihop": 47
+ },
+ "comp_wins": [
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What people has Maria met and helped while volunteering?",
+   "gold": "David, Jean, Cindy, Laura",
+   "teamem_pred": "Maria met a woman named Jean while volunteering at the homeless shelter.",
+   "preds": {
+    "full": "Maria has met and helped David, Jean, Laura, Cindy, and an 8-year-old girl.",
+    "rag": "Jean, a woman at the shelter, and a person who had been sad for months.",
+    "sessionrag": "Jean, a woman who had been through a divorce, lost her job, and ended up homeless.",
+    "memorybank": "Maria met an inspiring elderly veteran named Samuel at a veteran's hospital and received a gratitude note from a resident named Cindy at a homeless shelter.",
+    "memgpt": "Jean, a resilient woman she met at the shelter, and children she met at the shelter.",
+    "mem0": "Jean, children, and homeless shelter residents.",
+    "amem": "Maria met and helped an 8-year-old girl who was alone, a person who had been sad for months, and children at the shelter.",
+    "teamem_v4": "Maria met a woman named Jean while volunteering at the homeless shelter."
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D7:5 [25 February 2023] Maria: Wow John, your enthusiasm for making a better future is inspiring. Making a positive impact is so rewarding! While volunteering yesterday, I met this amazing woman, Jean, who had been through a lot, yet stayed optimistic and resilient. She showed me the importance of gratitude and connection.",
+    "D6:5 [05 February 2023] Maria: Yeah, at the event, I had a conversation with someone named David. Hearing his story of hardship and how he ended up in difficult circumstances was so humbling. It just showed me that everyone has their own story and deserves understanding.",
+    "D27:8 [03 August 2023] Maria: One of the residents at the shelter, Cindy, wrote it. It's a heartfelt expression of gratitude and shows the impact of the support they receive.",
+    "D21:19 [03 July 2023] Maria: One of the shelter residents, Laura, wrote us a letter expressing their gratitude. The impact we made on their life was inspiring!"
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What European countries has Maria been to?",
+   "gold": "Spain, England",
+   "teamem_pred": "England",
+   "preds": {
+    "full": "England and Spain",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Spain",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "England"
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": true,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D13:24 [04 May 2023] Maria: Last year I took a solo trip and took this pic in Spain. It reminded me that life is hard but there's still hope and beauty. It made me realize the importance of relying on my inner strength and appreciating small moments even more.",
+    "D8:15 [06 March 2023] Maria: Thanks, John! I got the idea from that trip to England a few years ago - I was mesmerized by the castles. I wanted to bring that same magic to my home, like a reminder of the world's beauty. I made a painting too!"
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What states has Maria vacationed at?",
+   "gold": "Oregon, Florida",
+   "teamem_pred": "Florida",
+   "preds": {
+    "full": "Florida, Spain, and England",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Florida"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D19:23 [16 June 2023] Maria: Yeah, John! I have a picture from a vacation in Florida. The colors were amazing, and I had a feeling of gratitude just sitting there with my family. It's in moments like these we make the best memories, ya know?",
+    "D18:3 [12 June 2023] Maria: Glad you're finding comfort, John. That mountaineering trip sounds amazing. Did you reach the summit? When I was younger, my family and I went on a road trip to Oregon."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 4,
+   "cat_name": "single-hop",
+   "question": "What event did John volunteer at last weekend?",
+   "gold": "career fair at a local school",
+   "teamem_pred": "A career fair at a local school",
+   "preds": {
+    "full": "John participated in a community event to raise money for a good cause, specifically a 5K charity run for veterans and their families.",
+    "rag": "A community event to raise money for a good cause",
+    "sessionrag": "John volunteered at a career fair at a local school.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "John participated in a community event to raise money for a good cause.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "John organized a 5K charity run in his neighborhood on the weekend of August 5-6, 2023.",
+    "teamem_v4": "A career fair at a local school"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": true,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D10:13 [07 April 2023] John: What a photo! Seeing everyone come together for a shared cause must have been inspiring. Last weekend I had an experience that reminded me of the impact we can make. I got to volunteer at a career fair at a local school, and it was incredible to see how lack of resources affects these kids' dreams. Being able to help them was such a rewarding experience."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 4,
+   "cat_name": "single-hop",
+   "question": "How often does John work out with his family?",
+   "gold": "Three times a week",
+   "teamem_pred": "Three times a week",
+   "preds": {
+    "full": "Three times a week",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Three times a week"
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D13:7 [04 May 2023] John: Thanks, Maria! Three times a week; it keeps us on track."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 4,
+   "cat_name": "single-hop",
+   "question": "What new activity did Maria start recently, as mentioned on 3 June, 2023?",
+   "gold": "volunteering at a local dog shelter once a month",
+   "teamem_pred": "Maria started volunteering at a local dog shelter.",
+   "preds": {
+    "full": "Volunteering at a local dog shelter",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Maria started volunteering at a local dog shelter."
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D17:12 [03 June 2023] Maria: John, that's such a great idea! It gives the pup a loving home and teaches your kids important values. If you need any help, let me know! I just started volunteering at a local dog shelter once a month."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 4,
+   "cat_name": "single-hop",
+   "question": "What does John think about trying new classes at the yoga studio?",
+   "gold": "Trying new classes is a fun way to switch up the exercise routine.",
+   "teamem_pred": "He thinks trying new stuff is a great way to push yourself and mix things up.",
+   "preds": {
+    "full": "John thinks trying new classes is a great way to push yourself and mix things up.",
+    "rag": "He thinks trying new stuff is a great way to push yourself and mix things up.",
+    "sessionrag": "He thinks trying new stuff is a great way to push yourself and mix things up.",
+    "memorybank": "He enjoys the chill vibe and has tried classes like kickboxing, circuit training, and weight training.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "He finds weight training challenging but peaceful.",
+    "amem": "He finds weight training challenging yet peaceful.",
+    "teamem_v4": "He thinks trying new stuff is a great way to push yourself and mix things up."
+   },
+   "judges": {
+    "full": true,
+    "rag": true,
+    "sessionrag": true,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D25:14 [22 July 2023] Maria: Cool, John! Trying new classes sounds like a fun way to switch up your exercise routine - I should give it a go!"
+   ]
+  },
+  {
+   "conv_id": "conv-42",
+   "category": 2,
+   "cat_name": "temporal",
+   "question": "When did Nate win his third tourney?",
+   "gold": "The week before 3June, 2022",
+   "teamem_pred": "Based on the provided memory context, Nate's first tournament win was in January 2022, and his second was in April 2022. The next recorded win is a regional video game tournament on **27 May 2022** (mentioned in the June 3, 2022 entry). Although the text does not explicitly label this as his \"third\" win, it is the third chronological victory mentioned in the sequence of events.\n\nAnswer: 27 May 2022",
+   "preds": {
+    "full": "Not mentioned in the conversation.",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Late April 2022",
+    "teamem_v4": "Based on the provided memory context, Nate's first tournament win was in January 2022, and his second was in April 2022. The next recorded win is a regional video game tournament on **27 May 2022** (mentioned in the June 3, 2022 entry). Although the text does not explicitly label this as his \"third\" win, it is the third chronological victory mentioned in the sequence of events.\n\nAnswer: 27 May 2022"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D14:8 [03 June 2022] Nate: I've been doing great - I just won another regional video game tournament last week! It was so cool, plus I met some new people. Connecting with fellow gamers is always awesome."
+   ]
+  },
+  {
+   "conv_id": "conv-42",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "How many times has Joanna's scripts been rejected?",
+   "gold": "Twice",
+   "teamem_pred": "Twice",
+   "preds": {
+    "full": "Not mentioned in the conversation.",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Twice"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D14:1 [03 June 2022] Joanna: Nate, after finishing my screenplay I got a rejection letter from a major company. It really bummed me out.",
+    "D24:12 [21 October 2022] Joanna: Well, I had a bit of a setback recently - another rejection from a production company."
+   ]
+  },
+  {
+   "conv_id": "conv-42",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "How many letters has Joanna recieved?",
+   "gold": "Two",
+   "teamem_pred": "Two",
+   "preds": {
+    "full": "Not mentioned in the conversation.",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Two"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D14:1 [03 June 2022] Joanna: Nate, after finishing my screenplay I got a rejection letter from a major company. It really bummed me out.",
+    "D18:5 [14 August 2022] Joanna: Yep. Last week, someone wrote me a letter after reading an online blog post I made about a hard moment in my life. Their words touched me; they said my story had brought them comfort. It was awesome to realize my words had that kind of power. It reminded me why I love writing."
+   ]
+  }
+ ],
+ "teamem_beats_full": [
+  {
+   "conv_id": "conv-41",
+   "category": 2,
+   "cat_name": "temporal",
+   "question": "Who did Maria have dinner with on May 3, 2023?",
+   "gold": "her mother",
+   "teamem_pred": "Her mom",
+   "preds": {
+    "full": "Not mentioned in the conversation.",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Her mom",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Her mother",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Her mom"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": true,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": true,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D13:16 [04 May 2023] Maria: Wow, John! It's great when you have that kind of support. My mom and I made some dinner together last night!"
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 2,
+   "cat_name": "temporal",
+   "question": "When did Maria donate her car?",
+   "gold": "21 December 2022",
+   "teamem_pred": "December 21, 2022",
+   "preds": {
+    "full": "Last week",
+    "rag": "22 December 2022",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "December 22, 2022",
+    "memgpt": "Maria donated her car on 21 December 2022 (the day before the session on 22 December 2022).",
+    "mem0": "December 21, 2022",
+    "amem": "December 21, 2022",
+    "teamem_v4": "December 21, 2022"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": true,
+    "mem0": true,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D2:1 [22 December 2022] Maria: Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 2,
+   "cat_name": "temporal",
+   "question": "When did John take a road trip to the Pacific Northwest?",
+   "gold": "2022",
+   "teamem_pred": "Last year (2022)",
+   "preds": {
+    "full": "Last year",
+    "rag": "Last year",
+    "sessionrag": "Last year",
+    "memorybank": "Last Friday",
+    "memgpt": "Last year",
+    "mem0": "In 2022",
+    "amem": "In 2022",
+    "teamem_v4": "Last year (2022)"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": true,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D11:3 [10 April 2023] John: Thanks, Maria. Your kind words mean a lot. Yeah, it's been tough with car trouble and money problems, but I stay positive and find a way. This picture reminds me of a road trip we took last year; even with bumps along the way, there's still beauty and hope.",
+    "D11:5 [10 April 2023] John: Thanks! We explored the coast up in the Pacific Northwest and hit some cool national parks. The beauty of nature was absolutely breathtaking!"
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What areas of the U.S. has John been to or is planning to go to?",
+   "gold": "Pacific northwest, east coast",
+   "teamem_pred": "The East Coast",
+   "preds": {
+    "full": "John has been to the Pacific Northwest, California, and is planning a trip to the East Coast.",
+    "rag": "The East Coast",
+    "sessionrag": "John is planning a trip to the East Coast.",
+    "memorybank": "The East Coast",
+    "memgpt": "John is planning a trip to the East Coast.",
+    "mem0": "The East Coast",
+    "amem": "John has been to the Pacific Northwest coast and national parks, and he is planning a trip to the East Coast.",
+    "teamem_v4": "The East Coast"
+   },
+   "judges": {
+    "full": false,
+    "rag": true,
+    "sessionrag": true,
+    "memorybank": true,
+    "memgpt": true,
+    "mem0": true,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D11:5 [10 April 2023] John: Thanks! We explored the coast up in the Pacific Northwest and hit some cool national parks. The beauty of nature was absolutely breathtaking!",
+    "D12:17 [18 April 2023] John: I'm planning a trip to the East Coast. How about you? Anything cool going on recently?"
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 2,
+   "cat_name": "temporal",
+   "question": "When did John have a party with veterans?",
+   "gold": "The Friday before 20 May 2023",
+   "teamem_pred": "Last Friday (19 May 2023)",
+   "preds": {
+    "full": "Last Friday",
+    "rag": "Last Friday before May 20, 2023",
+    "sessionrag": "Last Friday before May 20, 2023",
+    "memorybank": "Around May 20, 2023",
+    "memgpt": "During the session on 20 May 2023.",
+    "mem0": "Last Friday",
+    "amem": "Last Friday (mid-May 2023)",
+    "teamem_v4": "Last Friday (19 May 2023)"
+   },
+   "judges": {
+    "full": false,
+    "rag": true,
+    "sessionrag": true,
+    "memorybank": true,
+    "memgpt": false,
+    "mem0": true,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D15:11 [20 May 2023] John: Awesome, Maria! I knew you'd be on board. With your help, we can make a real impact. Thank you so much! Here's a pic from last Friday with some veterans who are really excited about this. Their support keeps me motivated."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What states has Maria vacationed at?",
+   "gold": "Oregon, Florida",
+   "teamem_pred": "Florida",
+   "preds": {
+    "full": "Florida, Spain, and England",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Florida"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D19:23 [16 June 2023] Maria: Yeah, John! I have a picture from a vacation in Florida. The colors were amazing, and I had a feeling of gratitude just sitting there with my family. It's in moments like these we make the best memories, ya know?",
+    "D18:3 [12 June 2023] Maria: Glad you're finding comfort, John. That mountaineering trip sounds amazing. Did you reach the summit? When I was younger, my family and I went on a road trip to Oregon."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What activities has Maria done with her church friends?",
+   "gold": "Hiking, picnic, volunteer work",
+   "teamem_pred": "Camping, hiking, having a picnic, and community work",
+   "preds": {
+    "full": "Camping, hiking, and having a picnic.",
+    "rag": "Camping, having a picnic, hiking, and community work.",
+    "sessionrag": "Had a picnic with games like charades and a scavenger hunt",
+    "memorybank": "Maria has gone camping, had a picnic with charades and a scavenger hunt, and gone hiking with her church friends.",
+    "memgpt": "Camping, a picnic, hiking, and community work.",
+    "mem0": "Hiking, having a picnic, and community work.",
+    "amem": "Hiking, a picnic with games like charades and a scavenger hunt, and community work.",
+    "teamem_v4": "Camping, hiking, having a picnic, and community work"
+   },
+   "judges": {
+    "full": false,
+    "rag": true,
+    "sessionrag": true,
+    "memorybank": false,
+    "memgpt": true,
+    "mem0": true,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D25:2 [22 July 2023] Maria: Hey John, glad work is going well! Having a good team is so important. I had a great experience last weekend hiking with my church  friends - it was great to be surrounded by supportive people and to enjoy nature. Felt so refreshing!",
+    "D24:6 [17 July 2023] Maria: Yeah, last weekend I had a picnic with some friends from church. We chilled under the trees, played games, and ate yummy food. It was great!",
+    "D28:5 [05 August 2023] John: Thanks Maria! I may have found a job at a tech company I like that needs my mechanical skills for their hardware team. It feels different, but I think it's a great opportunity to learn and contribute."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What exercises has John done?",
+   "gold": "Weight training, Circuit training, Kickboxing, yoga",
+   "teamem_pred": "John has done kickboxing, taekwondo, yoga, and is trying out different workout regimes.",
+   "preds": {
+    "full": "Kickboxing, taekwondo, yoga, weight training, boot camps, and rock climbing.",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Kickboxing",
+    "memorybank": "Yoga and kickboxing",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Taekwondo",
+    "amem": "John participated in a 5K charity run.",
+    "teamem_v4": "John has done kickboxing, taekwondo, yoga, and is trying out different workout regimes."
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": true,
+    "memorybank": true,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D25:17 [22 July 2023] John: I've done weight training so far too. It was challenging but peaceful, kinda like yoga.",
+    "D25:13 [22 July 2023] John: Yeah, they offer a a bunch, like yoga, kickboxing, and circuit training. It keeps things interesting!",
+    "D10:1 [07 April 2023] John: Hey Maria, I'm so excited to tell you I started a weekend yoga class with a colleague - it's awesome! I feel great, both mentally and physically after each session. I'd been wanting to try yoga for a while and finally took the plunge. Simple stretching and breathing is having such a positive effect on my wellbeing. And the instructor is great too.",
+    "D1:4 [17 December 2022] John: Woah, Maria, that sounds cool! I'm doing kickboxing and it's giving me so much energy."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 2,
+   "cat_name": "temporal",
+   "question": "When did Maria take up community work with her church friends?",
+   "gold": "August 4, 2023",
+   "teamem_pred": "04 August 2023",
+   "preds": {
+    "full": "Yesterday",
+    "rag": "04 August 2023",
+    "sessionrag": "Yesterday",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Yesterday, relative to the conversation on 05 August 2023.",
+    "mem0": "August 4, 2023",
+    "amem": "The day before August 4, 2023",
+    "teamem_v4": "04 August 2023"
+   },
+   "judges": {
+    "full": false,
+    "rag": true,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": true,
+    "mem0": true,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D28:8 [05 August 2023] Maria: Hey John, I'm here for you! Staying positive makes a big difference, even in tough times. Yesterday, I took up some community work with my friends from church. It was super rewarding!"
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 4,
+   "cat_name": "single-hop",
+   "question": "What event did John volunteer at last weekend?",
+   "gold": "career fair at a local school",
+   "teamem_pred": "A career fair at a local school",
+   "preds": {
+    "full": "John participated in a community event to raise money for a good cause, specifically a 5K charity run for veterans and their families.",
+    "rag": "A community event to raise money for a good cause",
+    "sessionrag": "John volunteered at a career fair at a local school.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "John participated in a community event to raise money for a good cause.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "John organized a 5K charity run in his neighborhood on the weekend of August 5-6, 2023.",
+    "teamem_v4": "A career fair at a local school"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": true,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D10:13 [07 April 2023] John: What a photo! Seeing everyone come together for a shared cause must have been inspiring. Last weekend I had an experience that reminded me of the impact we can make. I got to volunteer at a career fair at a local school, and it was incredible to see how lack of resources affects these kids' dreams. Being able to help them was such a rewarding experience."
+   ]
+  }
+ ],
+ "teamem_beats_sessionrag_multihop": [
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What martial arts has John done?",
+   "gold": "Kickboxing, Taekwondo",
+   "teamem_pred": "Kickboxing and taekwondo",
+   "preds": {
+    "full": "Kickboxing",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "John has done kickboxing and weight training.",
+    "memorybank": "Kickboxing",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Taekwondo",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Kickboxing and taekwondo"
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": true,
+    "memgpt": false,
+    "mem0": true,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D2:28 [22 December 2022] John:  Yep, let's keep making great memories with our loved ones and cherishing the time we have. I'm off to do some taekwondo!",
+    "D1:4 [17 December 2022] John: Woah, Maria, that sounds cool! I'm doing kickboxing and it's giving me so much energy."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What type of volunteering have John and Maria both done?",
+   "gold": "Volunteering at a homeless shelter",
+   "teamem_pred": "Volunteering at a homeless shelter",
+   "preds": {
+    "full": "Both have volunteered at a homeless shelter.",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "John has volunteered as a mentor for a local school and joined a fire-fighting brigade, while Maria has volunteered at homeless shelters.",
+    "memgpt": "Both have volunteered at a homeless shelter.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Volunteering at a homeless shelter",
+    "teamem_v4": "Volunteering at a homeless shelter"
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": true,
+    "mem0": false,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D3:5 [01 January 2023] John: We held some events and got to meet some people. We went to a homeless shelter to give out food and supplies. Seeing the smiles on their faces, we knew we made a real difference. We also organized a toy drive for kids in need. It was amazing seeing the community come together to spread some joy.",
+    "D2:1 [22 December 2022] Maria: Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunteer at yesterday. How's the campaign going? I'm keen to hearabout it."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What items des John mention having as a child?",
+   "gold": "A doll, a film camera",
+   "teamem_pred": "A film camera and a little doll.",
+   "preds": {
+    "full": "A film camera and a little doll.",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "A film camera",
+    "amem": "A film camera",
+    "teamem_v4": "A film camera and a little doll."
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": true,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D5:13 [28 January 2023] John: It reminds me of something from my childhood. I had a little doll like this and it always made me feel better. It reminds me to always look out for others, especially when they're feeling down.",
+    "D3:15 [01 January 2023] John: Wow, nature can be so beautiful! It reminds me of the film camera I had as a kid, I took plenty of beach pics. Thanks for sharing."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "Who gave Maria's family money when she was younger and her family was going through tough times?",
+   "gold": "Her aunt",
+   "teamem_pred": "Her aunt",
+   "preds": {
+    "full": "Maria's aunt",
+    "rag": "Her auntie",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Her auntie",
+    "mem0": "Her aunt",
+    "amem": "Her aunt",
+    "teamem_v4": "Her aunt"
+   },
+   "judges": {
+    "full": true,
+    "rag": true,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": true,
+    "mem0": true,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D6:9 [05 February 2023] Maria: Thanks, John. When I was younger, we had some money problems and had to rely on outside help from out auntie. It was a tough learning experience about the importance of helping others who struggle.",
+    "D5:8 [28 January 2023] Maria: I started volunteering to help make a difference. My aunt believed in volunteering, and used to help my family out when we were struggling, so I'm inspired by her. It makes me happy knowing I can brighten somebody's day."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What people has Maria met and helped while volunteering?",
+   "gold": "David, Jean, Cindy, Laura",
+   "teamem_pred": "Maria met a woman named Jean while volunteering at the homeless shelter.",
+   "preds": {
+    "full": "Maria has met and helped David, Jean, Laura, Cindy, and an 8-year-old girl.",
+    "rag": "Jean, a woman at the shelter, and a person who had been sad for months.",
+    "sessionrag": "Jean, a woman who had been through a divorce, lost her job, and ended up homeless.",
+    "memorybank": "Maria met an inspiring elderly veteran named Samuel at a veteran's hospital and received a gratitude note from a resident named Cindy at a homeless shelter.",
+    "memgpt": "Jean, a resilient woman she met at the shelter, and children she met at the shelter.",
+    "mem0": "Jean, children, and homeless shelter residents.",
+    "amem": "Maria met and helped an 8-year-old girl who was alone, a person who had been sad for months, and children at the shelter.",
+    "teamem_v4": "Maria met a woman named Jean while volunteering at the homeless shelter."
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D7:5 [25 February 2023] Maria: Wow John, your enthusiasm for making a better future is inspiring. Making a positive impact is so rewarding! While volunteering yesterday, I met this amazing woman, Jean, who had been through a lot, yet stayed optimistic and resilient. She showed me the importance of gratitude and connection.",
+    "D6:5 [05 February 2023] Maria: Yeah, at the event, I had a conversation with someone named David. Hearing his story of hardship and how he ended up in difficult circumstances was so humbling. It just showed me that everyone has their own story and deserves understanding.",
+    "D27:8 [03 August 2023] Maria: One of the residents at the shelter, Cindy, wrote it. It's a heartfelt expression of gratitude and shows the impact of the support they receive.",
+    "D21:19 [03 July 2023] Maria: One of the shelter residents, Laura, wrote us a letter expressing their gratitude. The impact we made on their life was inspiring!"
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What causes does John feel passionate about supporting?",
+   "gold": "Veterans, schools, infrastructure",
+   "teamem_pred": "John is passionate about improving education and infrastructure, supporting veterans and their rights, and helping victims of domestic abuse.",
+   "preds": {
+    "full": "John is passionate about improving education and infrastructure, supporting military veterans, and helping victims of domestic abuse.",
+    "rag": "Improving education and infrastructure, and supporting veterans.",
+    "sessionrag": "Veterans and their families, and victims of domestic abuse.",
+    "memorybank": "John is passionate about supporting military veterans, infrastructure reform, and victims of domestic abuse.",
+    "memgpt": "John is passionate about improving education and infrastructure, supporting veterans, and community service through his role in the fire-fighting brigade.",
+    "mem0": "Veterans and their rights",
+    "amem": "John is passionate about supporting victims of domestic abuse, education reform, and infrastructure development.",
+    "teamem_v4": "John is passionate about improving education and infrastructure, supporting veterans and their rights, and helping victims of domestic abuse."
+   },
+   "judges": {
+    "full": true,
+    "rag": true,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": true,
+    "mem0": true,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D15:3 [20 May 2023] John: Hi Maria, thanks for asking. I've always been passionate about veterans and their rights. Last week, I realized again how much they've done for us and wanted to show my appreciation in some way. So, I worked on a project to support them. It's my way of giving back.",
+    "D12:5 [18 April 2023] John: Recently, education reform and infrastructure development. Good access to quality education and updated infrastructure are key to a thriving and successful community. My goal is to get conversations going and get people involved by sharing ideas and taking action. It's really empowering to know I can help make a difference in people's lives.",
+    "D9:8 [02 April 2023] John: Thanks, Maria! Improving education and infrastructure is particularly interesting to me. It's important for our community.",
+    "D1:8 [17 December 2022] John: I'm passionate about improving education and infrastructure in our community. Those are my main focuses."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What outdoor activities has John done with his colleagues?",
+   "gold": "Hiking, mountaineering",
+   "teamem_pred": "A hiking trip",
+   "preds": {
+    "full": "John went on a hiking trip and a mountaineering trip with his colleagues.",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "A tech-for-good convention and a mountaineering trip",
+    "memgpt": "John went to a convention with his colleagues.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Mountaineering and hiking",
+    "teamem_v4": "A hiking trip"
+   },
+   "judges": {
+    "full": true,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": true,
+    "memgpt": false,
+    "mem0": false,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D18:2 [12 June 2023] John: Hey Maria, thanks for your kind words. It's still tough, but I'm finding some comfort in the good memories. Wow, your camping trip sounds awesome! I went on a mountaineering trip last week with some workmates. It was great and helped clear my head. Anything else cool happening in your life?",
+    "D16:2 [25 May 2023] Maria: Hey John! Cool that it's going well - you and your friends look like a great team! I'm busy at the shelter getting ready for a fundraiser next week. Hopefully, I can raise enough to cover basic needs for the homeless."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What states has Maria vacationed at?",
+   "gold": "Oregon, Florida",
+   "teamem_pred": "Florida",
+   "preds": {
+    "full": "Florida, Spain, and England",
+    "rag": "Not mentioned in the conversation.",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Not mentioned in the conversation.",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Not mentioned in the conversation.",
+    "teamem_v4": "Florida"
+   },
+   "judges": {
+    "full": false,
+    "rag": false,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": false,
+    "mem0": false,
+    "amem": false,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D19:23 [16 June 2023] Maria: Yeah, John! I have a picture from a vacation in Florida. The colors were amazing, and I had a feeling of gratitude just sitting there with my family. It's in moments like these we make the best memories, ya know?",
+    "D18:3 [12 June 2023] Maria: Glad you're finding comfort, John. That mountaineering trip sounds amazing. Did you reach the summit? When I was younger, my family and I went on a road trip to Oregon."
+   ]
+  },
+  {
+   "conv_id": "conv-41",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What food item did Maria drop off at the homeless shelter?",
+   "gold": "Cakes",
+   "teamem_pred": "Baked goods",
+   "preds": {
+    "full": "Cakes",
+    "rag": "Baked goods",
+    "sessionrag": "Not mentioned in the conversation.",
+    "memorybank": "Not mentioned in the conversation.",
+    "memgpt": "Baked goods",
+    "mem0": "Baked goods",
+    "amem": "Baked goods",
+    "teamem_v4": "Baked goods"
+   },
+   "judges": {
+    "full": true,
+    "rag": true,
+    "sessionrag": false,
+    "memorybank": false,
+    "memgpt": true,
+    "mem0": true,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D26:1 [31 July 2023] Maria: Hey John, I'm doing ok - hope you are too. Some interesting stuff has been going on; last week I dropped off that stuff I baked at the homeless shelter. It was great and I'm more motivated than ever to help people.",
+    "D25:19 [22 July 2023] John: Yeah, it's been great for me. Let me know if you need any advice to get started."
+   ]
+  },
+  {
+   "conv_id": "conv-42",
+   "category": 1,
+   "cat_name": "multi-hop",
+   "question": "What emotions is Joanna feeling about  the screenplay she submitted?",
+   "gold": "Relief, excitement,worry, hope,anxiety.",
+   "teamem_pred": "Relief, excitement, and worry",
+   "preds": {
+    "full": "Relief, excitement, and anxiety",
+    "rag": "Relief, excitement, and anxiety",
+    "sessionrag": "Relief, excitement, and some anxiety",
+    "memorybank": "Anxious excitement",
+    "memgpt": "Relief, excitement, and anxiety",
+    "mem0": "Not mentioned in the conversation.",
+    "amem": "Mixed emotions (relief, excitement, worry)",
+    "teamem_v4": "Relief, excitement, and worry"
+   },
+   "judges": {
+    "full": true,
+    "rag": true,
+    "sessionrag": false,
+    "memorybank": true,
+    "memgpt": true,
+    "mem0": false,
+    "amem": true,
+    "teamem_v4": true
+   },
+   "evidence_turns": [
+    "D2:7 [23 January 2022] Joanna: Woohoo, Nate! I'm feeling a rollercoaster of emotions - relief, excitement, some anxiety - over finishing this project. Now I'm gonna submit it to some film festivals and (hopefully) get producers and directors to check it out. Here's hoping!",
+    "D3:1 [07 February 2022] Joanna: Hey Nate, long time no see! The screenplay I sent in to the film festival has been on my mind all day everyday. I keep bouncing between crazy emotions like relief, excitement and worry! Fingers crossed a producer or director falls in love with it and it ends up on the big screen - that would be awesome!"
+   ]
+  }
+ ]
+}

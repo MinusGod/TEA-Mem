@@ -1,0 +1,19 @@
+{
+ "teamem_v4": {
+  "n": 144,
+  "overall_1_4": 0.7456140350877193,
+  "adversarial": 0.9666666666666667,
+  "bycat": {
+   "multi-hop": 0.6153846153846154,
+   "temporal": 0.8666666666666667,
+   "open-domain": 0.25,
+   "single-hop": 0.82,
+   "adversarial": 0.9666666666666667
+  },
+  "f1_1_4": 0.4582285594472982,
+  "avg_ctx_words": 1527.2152777777778,
+  "avg_prompt_tokens": 2391.159722222222,
+  "build_tokens": 92019,
+  "query_llm_tokens": 20065
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "amem": {
+  "n": 144,
+  "overall_1_4": 0.5,
+  "adversarial": 1.0,
+  "bycat": {
+   "multi-hop": 0.38461538461538464,
+   "temporal": 0.6,
+   "open-domain": 0.125,
+   "single-hop": 0.56,
+   "adversarial": 1.0
+  },
+  "f1_1_4": 0.28510234057898776,
+  "avg_ctx_words": 679.875,
+  "avg_prompt_tokens": 1007.6458333333334,
+  "build_tokens": 108137,
+  "query_llm_tokens": 0
+ },
+ "full": {
+  "n": 144,
+  "overall_1_4": 0.6842105263157895,
+  "adversarial": 0.9333333333333333,
+  "bycat": {
+   "multi-hop": 0.5769230769230769,
+   "temporal": 0.6333333333333333,
+   "open-domain": 0.25,
+   "single-hop": 0.84,
+   "adversarial": 0.9333333333333333
+  },
+  "f1_1_4": 0.37075148727637575,
+  "avg_ctx_words": 9833.958333333334,
+  "avg_prompt_tokens": 13635.569444444445,
+  "build_tokens": 0,
+  "query_llm_tokens": 0
+ },
+ "mem0": {
+  "n": 144,
+  "overall_1_4": 0.5175438596491229,
+  "adversarial": 1.0,
+  "bycat": {
+   "multi-hop": 0.34615384615384615,
+   "temporal": 0.7333333333333333,
+   "open-domain": 0.0,
+   "single-hop": 0.56,
+   "adversarial": 1.0
+  },
+  "f1_1_4": 0.34183972674446783,
+  "avg_ctx_words": 127.84722222222223,
+  "avg_prompt_tokens": 286.1388888888889,
+  "build_tokens": 94807,
+  "query_llm_tokens": 0
+ },
+ "memgpt": {
+  "n": 144,
+  "overall_1_4": 0.5614035087719298,
+  "adversarial": 0.9666666666666667,
+  "bycat": {
+   "multi-hop": 0.34615384615384615,
+   "temporal": 0.6333333333333333,
+   "open-domain": 0.25,
+   "single-hop": 0.68,
+   "adversarial": 0.9666666666666667
+  },
+  "f1_1_4": 0.3222065045426324,
+  "avg_ctx_words": 542.2986111111111,
+  "avg_prompt_tokens": 926.8819444444445,
+  "build_tokens": 63202,
+  "query_llm_tokens": 0
+ },
+ "memorybank": {
+  "n": 144,
+  "overall_1_4": 0.4649122807017544,
+  "adversarial": 0.9666666666666667,
+  "bycat": {
+   "multi-hop": 0.34615384615384615,
+   "temporal": 0.5,
+   "open-domain": 0.25,
+   "single-hop": 0.54,
+   "adversarial": 0.9666666666666667
+  },
+  "f1_1_4": 0.28459383297779556,
+  "avg_ctx_words": 784.5555555555555,
+  "avg_prompt_tokens": 1101.013888888889,
+  "build_tokens": 40380,
+  "query_llm_tokens": 0
+ },
+ "rag": {
+  "n": 144,
+  "overall_1_4": 0.5614035087719298,
+  "adversarial": 1.0,
+  "bycat": {
+   "multi-hop": 0.3076923076923077,
+   "temporal": 0.6666666666666666,
+   "open-domain": 0.25,
+   "single-hop": 0.68,
+   "adversarial": 1.0
+  },
+  "f1_1_4": 0.34228702447088216,
+  "avg_ctx_words": 361.2361111111111,
+  "avg_prompt_tokens": 728.5763888888889,
+  "build_tokens": 0,
+  "query_llm_tokens": 0
+ },
+ "teamem": {
+  "n": 144,
+  "overall_1_4": 0.7192982456140351,
+  "adversarial": 0.9666666666666667,
+  "bycat": {
+   "multi-hop": 0.5769230769230769,
+   "temporal": 0.8,
+   "open-domain": 0.25,
+   "single-hop": 0.82,
+   "adversarial": 0.9666666666666667
+  },
+  "f1_1_4": 0.46634184809524554,
+  "avg_ctx_words": 1390.6458333333333,
+  "avg_prompt_tokens": 2168.9375,
+  "build_tokens": 89185,
+  "query_llm_tokens": 20065
+ },
+ "teamem_nodecomp": {
+  "n": 144,
+  "overall_1_4": 0.6491228070175439,
+  "adversarial": 0.9666666666666667,
+  "bycat": {
+   "multi-hop": 0.4230769230769231,
+   "temporal": 0.8,
+   "open-domain": 0.125,
+   "single-hop": 0.76,
+   "adversarial": 0.9666666666666667
+  },
+  "f1_1_4": 0.42293629858739196,
+  "avg_ctx_words": 975.7152777777778,
+  "avg_prompt_tokens": 1557.1527777777778,
+  "build_tokens": 89185,
+  "query_llm_tokens": 0
+ },
+ "teamem_noexpand": {
+  "n": 144,
+  "overall_1_4": 0.5789473684210527,
+  "adversarial": 1.0,
+  "bycat": {
+   "multi-hop": 0.4230769230769231,
+   "temporal": 0.7333333333333333,
+   "open-domain": 0.125,
+   "single-hop": 0.64,
+   "adversarial": 1.0
+  },
+  "f1_1_4": 0.38076156734710853,
+  "avg_ctx_words": 191.15972222222223,
+  "avg_prompt_tokens": 471.72222222222223,
+  "build_tokens": 89185,
+  "query_llm_tokens": 20065
+ },
+ "teamem_notemporal": {
+  "n": 144,
+  "overall_1_4": 0.6754385964912281,
+  "adversarial": 0.9666666666666667,
+  "bycat": {
+   "multi-hop": 0.5769230769230769,
+   "temporal": 0.6666666666666666,
+   "open-domain": 0.25,
+   "single-hop": 0.8,
+   "adversarial": 0.9666666666666667
+  },
+  "f1_1_4": 0.43941744834941904,
+  "avg_ctx_words": 1338.0833333333333,
+  "avg_prompt_tokens": 1988.6041666666667,
+  "build_tokens": 89185,
+  "query_llm_tokens": 20065
+ },
+ "teamem_v1": {
+  "n": 144,
+  "overall_1_4": 0.6578947368421053,
+  "adversarial": 1.0,
+  "bycat": {
+   "multi-hop": 0.5769230769230769,
+   "temporal": 0.7,
+   "open-domain": 0.25,
+   "single-hop": 0.74,
+   "adversarial": 1.0
+  },
+  "f1_1_4": 0.4196095988890081,
+  "avg_ctx_words": 925.0833333333334,
+  "avg_prompt_tokens": 1493.1180555555557,
+  "build_tokens": 76162,
+  "query_llm_tokens": 20065
+ }
+}

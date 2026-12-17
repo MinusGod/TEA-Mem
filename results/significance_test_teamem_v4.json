@@ -1,0 +1,212 @@
+{
+ "amem": {
+  "n": 502,
+  "ours_only_correct": 92,
+  "other_only_correct": 43,
+  "p_two_sided": 2.9909603590126025e-05,
+  "n_all": 622,
+  "p_all_two_sided": 6.10603214521753e-05,
+  "ci95": [
+   0.5239043824701195,
+   0.6115537848605578
+  ]
+ },
+ "full": {
+  "n": 502,
+  "ours_only_correct": 70,
+  "other_only_correct": 50,
+  "p_two_sided": 0.08240747932752655,
+  "n_all": 622,
+  "p_all_two_sided": 0.10420386640532595,
+  "ci95": [
+   0.5836653386454184,
+   0.6653386454183267
+  ]
+ },
+ "mem0": {
+  "n": 502,
+  "ours_only_correct": 117,
+  "other_only_correct": 29,
+  "p_two_sided": 9.907720036770015e-14,
+  "n_all": 622,
+  "p_all_two_sided": 2.3439580458997396e-13,
+  "ci95": [
+   0.448207171314741,
+   0.5338645418326693
+  ]
+ },
+ "memgpt": {
+  "n": 502,
+  "ours_only_correct": 116,
+  "other_only_correct": 21,
+  "p_two_sided": 4.0351716537553295e-17,
+  "n_all": 622,
+  "p_all_two_sided": 1.5677310787896847e-17,
+  "ci95": [
+   0.4342629482071713,
+   0.5179282868525896
+  ]
+ },
+ "memorybank": {
+  "n": 502,
+  "ours_only_correct": 144,
+  "other_only_correct": 38,
+  "p_two_sided": 1.0039184936496666e-15,
+  "n_all": 622,
+  "p_all_two_sided": 1.4156815110420023e-15,
+  "ci95": [
+   0.4103585657370518,
+   0.49800796812749004
+  ]
+ },
+ "rag": {
+  "n": 502,
+  "ours_only_correct": 114,
+  "other_only_correct": 26,
+  "p_two_sided": 2.4239447396778808e-14,
+  "n_all": 622,
+  "p_all_two_sided": 9.117043873611709e-15,
+  "ci95": [
+   0.44621513944223107,
+   0.5338645418326693
+  ]
+ },
+ "sessionrag": {
+  "n": 502,
+  "ours_only_correct": 64,
+  "other_only_correct": 38,
+  "p_two_sided": 0.0129204519111262,
+  "n_all": 622,
+  "p_all_two_sided": 0.014779410517038355,
+  "ci95": [
+   0.5677290836653387,
+   0.6573705179282868
+  ]
+ },
+ "teamem": {
+  "n": 502,
+  "ours_only_correct": 56,
+  "other_only_correct": 27,
+  "p_two_sided": 0.0019314374822250473,
+  "n_all": 622,
+  "p_all_two_sided": 0.0008464960856166748,
+  "ci95": [
+   0.5657370517928287,
+   0.6533864541832669
+  ]
+ },
+ "teamem_nodecomp": {
+  "n": 502,
+  "ours_only_correct": 49,
+  "other_only_correct": 21,
+  "p_two_sided": 0.0010932449729686132,
+  "n_all": 622,
+  "p_all_two_sided": 0.0012935849626762883,
+  "ci95": [
+   0.5637450199203188,
+   0.6533864541832669
+  ]
+ },
+ "teamem_noexpand": {
+  "n": 502,
+  "ours_only_correct": 102,
+  "other_only_correct": 19,
+  "p_two_sided": 6.364983531202538e-15,
+  "n_all": 622,
+  "p_all_two_sided": 3.495517142189368e-14,
+  "ci95": [
+   0.4581673306772908,
+   0.5418326693227091
+  ]
+ },
+ "teamem_notemporal": {
+  "n": 502,
+  "ours_only_correct": 59,
+  "other_only_correct": 26,
+  "p_two_sided": 0.0004471991792769285,
+  "n_all": 622,
+  "p_all_two_sided": 0.0005243546737950249,
+  "ci95": [
+   0.5557768924302788,
+   0.6414342629482072
+  ]
+ },
+ "teamem_v4_nodecomp": {
+  "n": 502,
+  "ours_only_correct": 34,
+  "other_only_correct": 19,
+  "p_two_sided": 0.053438810537711046,
+  "n_all": 622,
+  "p_all_two_sided": 0.0402235640957167,
+  "ci95": [
+   0.5956175298804781,
+   0.6772908366533864
+  ]
+ },
+ "teamem_v4_nodualanchor": {
+  "n": 502,
+  "ours_only_correct": 17,
+  "other_only_correct": 9,
+  "p_two_sided": 0.16863754391670227,
+  "n_all": 622,
+  "p_all_two_sided": 0.16863754391670227,
+  "ci95": [
+   0.6075697211155379,
+   0.6892430278884463
+  ]
+ },
+ "teamem_v4_noexpand": {
+  "n": 502,
+  "ours_only_correct": 64,
+  "other_only_correct": 9,
+  "p_two_sided": 2.378889919863532e-11,
+  "n_all": 622,
+  "p_all_two_sided": 8.957423581215868e-11,
+  "ci95": [
+   0.5139442231075697,
+   0.599601593625498
+  ]
+ },
+ "teamem_v4_nofacts": {
+  "n": 502,
+  "ours_only_correct": 78,
+  "other_only_correct": 25,
+  "p_two_sided": 1.609927176950882e-07,
+  "n_all": 622,
+  "p_all_two_sided": 9.374509128245465e-08,
+  "ci95": [
+   0.5179282868525896,
+   0.6055776892430279
+  ]
+ },
+ "teamem_v4_norrf": {
+  "n": 502,
+  "ours_only_correct": 24,
+  "other_only_correct": 13,
+  "p_two_sided": 0.09887174959294498,
+  "n_all": 622,
+  "p_all_two_sided": 0.14330665429588407,
+  "ci95": [
+   0.601593625498008,
+   0.6852589641434262
+  ]
+ },
+ "teamem_v4_notemporal": {
+  "n": 502,
+  "ours_only_correct": 33,
+  "other_only_correct": 15,
+  "p_two_sided": 0.013283281562245008,
+  "n_all": 622,
+  "p_all_two_sided": 0.015346677832630107,
+  "ci95": [
+   0.5876494023904383,
+   0.6693227091633466
+  ]
+ },
+ "teamem_v4": {
+  "ci95": [
+   0.6254980079681275,
+   0.7071713147410359
+  ]
+ }
+}

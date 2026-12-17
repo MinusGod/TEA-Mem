@@ -1,0 +1,1271 @@
+{
+ "tag": "testfull",
+ "method": "teamem_v4",
+ "retriever": "bm25",
+ "n": 138,
+ "total_failures": 395,
+ "counts": {
+  "partial_hop_miss": 35,
+  "total_retrieval_miss": 34,
+  "incomplete_aggregation": 3,
+  "reasoning_error": 14,
+  "judge_strict_or_noise": 2,
+  "false_abstention": 26,
+  "temporal_error": 6,
+  "abstention_failure": 18
+ },
+ "share": {
+  "partial_hop_miss": 25.4,
+  "total_retrieval_miss": 24.6,
+  "incomplete_aggregation": 2.2,
+  "reasoning_error": 10.1,
+  "judge_strict_or_noise": 1.4,
+  "false_abstention": 18.8,
+  "temporal_error": 4.3,
+  "abstention_failure": 13.0
+ },
+ "records": [
+  {
+   "conv_id": "conv-44",
+   "question": "How many dogs does Andrew have?",
+   "category": 1,
+   "gold": "3",
+   "prediction": "Andrew has two dogs named Toby and Buddy.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/3"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What kind of fiction stories does Tim write?",
+   "category": 1,
+   "gold": "Fantasy stories with plot twists",
+   "prediction": "Tim writes articles about fantasy novels.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/2"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What is Joanna allergic to?",
+   "category": 1,
+   "gold": "Most reptiles,animals with fur,cockroaches, dairy",
+   "prediction": "Most reptiles, animals with fur, turtles, and cockroaches",
+   "tax": "incomplete_aggregation",
+   "ev_hit": "3/3"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "How many times has Nate taken his turtles on a walk?",
+   "category": 1,
+   "gold": "Twice.",
+   "prediction": "At least twice",
+   "tax": "reasoning_error",
+   "ev_hit": "2/2"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "How many charity tournaments has John organized till date?",
+   "category": 1,
+   "gold": "two",
+   "prediction": "Based on the provided memory context, John organized **one** charity tournament (the CS:GO tournament on May 7, 2022). While he plans to organize more, only one is explicitly stated as having been organized for charity.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What kind of healthy meals did Sam start eating after getting a health scare?",
+   "category": 1,
+   "gold": "salad, grilled salmon and vegetables, grilled chicken and veggie stir-fry, Beef Merlot, fruit bowl, smoothie bowl",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "3/7"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "What is a shared frustration regarding dog ownership for Audrey and Andrew?",
+   "category": 1,
+   "gold": "Not being able to find pet friendly spots.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "What did Audrey get wtih having so many dogs?",
+   "category": 1,
+   "gold": "Companionship",
+   "prediction": "She got a tattoo of her four dogs.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What movies have both Joanna and Nate seen?",
+   "category": 1,
+   "gold": "\"Little Women\", \"Lord of the Rings\"",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/3"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What book recommendations has Joanna given to Nate?",
+   "category": 1,
+   "gold": "\"Little Women\",'A Court of Thorns andRoses'.",
+   "prediction": "Joanna recommended that Nate read lots of books, try different genres, and find a fantasy book series to read through.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/3"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "Has Andrew moved into a new apartment for his dogs?",
+   "category": 1,
+   "gold": "No",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "How many dogs has Maria adopted from the dog shelter she volunteers at?",
+   "category": 1,
+   "gold": "two",
+   "prediction": "One",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "Where did Audrey get Pixie from?",
+   "category": 1,
+   "gold": "breeder",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "Which locations does Deborah practice her yoga at?",
+   "category": 1,
+   "gold": "at her mother's old home, park, yoga studio, beach",
+   "prediction": "the beach, in the park, and in Bali",
+   "tax": "partial_hop_miss",
+   "ev_hit": "2/5"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "What area was hit by a flood?",
+   "category": 1,
+   "gold": "West County",
+   "prediction": "John's old area",
+   "tax": "judge_strict_or_noise",
+   "ev_hit": "2/2"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "How many times has Calvin had to deal with insurance paperwork?",
+   "category": 1,
+   "gold": "two times",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "2/2"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "What does help Calvin stay connected to the creative process?",
+   "category": 1,
+   "gold": "Calvin stays connected to the creative process by always staying up-to-date on world events and watching documentaries about artists.",
+   "prediction": "Writing lyrics and notes",
+   "tax": "reasoning_error",
+   "ev_hit": "2/2"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What is a stress reliever for Evan?",
+   "category": 1,
+   "gold": "Drawing, traveling, places with a beautiful view, yoga, sunsets or something comfortable for Evan",
+   "prediction": "Painting",
+   "tax": "partial_hop_miss",
+   "ev_hit": "4/11"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What kinds of things did Evan have broken?",
+   "category": 1,
+   "gold": "His old Prius and his new Prius.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/5"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What mediums does Nate use to play games?",
+   "category": 1,
+   "gold": "Gamecube, PC,Playstation.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/3"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What things has Nate reccomended to Joanna?",
+   "category": 1,
+   "gold": "A pet,\"The Lord of the Rings\" movies,a dragon book series,coconut flavoring,\"Project Hail Mary\" book,Xenoblade Chronicles, dairy-free margarine, coconut oil",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/6"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "Which of Joanna's screenplay were rejected from production companies?",
+   "category": 1,
+   "gold": "first screenplay on drama and romance, third screenplay on loss identity and connection",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "2/5"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "Which books has John recommended to James?",
+   "category": 1,
+   "gold": "The Name of the Wind, Stormlight Archive, Kingkiller Chronicles, Expanse",
+   "prediction": "\"The Stormlight Archive\", \"Kingkiller Chronicle\", and \"The Expanse\" series",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What outdoor activities does John enjoy?",
+   "category": 1,
+   "gold": "Hiking, surfing",
+   "prediction": "John enjoys hiking, cooking, and jogging.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "What activities has Dave participated in with his friends?",
+   "category": 1,
+   "gold": "weekly visits to local parks, countryside roadtrip, celebration of the opening of his car maintenance shop, card-playing nights",
+   "prediction": "Hanging out at parks, regular walks, a road trip, and a card night.",
+   "tax": "incomplete_aggregation",
+   "ev_hit": "4/4"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "How many times has John injured his ankle?",
+   "category": 1,
+   "gold": "two times",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What motivates Evan to take care of his health?",
+   "category": 1,
+   "gold": "family, fitness tracker, thirst for adventure on interesting hikes",
+   "prediction": "His family and the object that symbolizes strength and resilience.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/3"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "What kind of classes or groups has Audrey joined to take better care of her dogs?",
+   "category": 1,
+   "gold": "positive reinforcement training workshop to bond with pets, dog training course, agility training course, grooming course, dog-owners group",
+   "prediction": "positive reinforcement training class, agility classes, and a dog owners group",
+   "tax": "partial_hop_miss",
+   "ev_hit": "3/5"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "Who did John go to yoga with?",
+   "category": 1,
+   "gold": "Rob",
+   "prediction": "a colleague",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "What is Dave's favorite activity?",
+   "category": 1,
+   "gold": "Restoring cars",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/3"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "When did John start playing professionally?",
+   "category": 2,
+   "gold": "May, 2023",
+   "prediction": "Just under a year before December 6, 2023",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "How many days did James plan to spend on his trip in Canada?",
+   "category": 2,
+   "gold": "19 days",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "When did Evan have a drunken night with his friends?",
+   "category": 2,
+   "gold": "January 9, 2023",
+   "prediction": "January 9, 2024",
+   "tax": "temporal_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "When did Calvin plan on travelling to Tokyo the second time?",
+   "category": 2,
+   "gold": "November 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "When did John participate in a 5K charity run?",
+   "category": 2,
+   "gold": "first weekend of August 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "How long did it take for James to complete his Witcher-inspired game?",
+   "category": 2,
+   "gold": "six months",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "When did Dave find the car he repaired and started sharing in his blog?",
+   "category": 2,
+   "gold": "last week of October 2023",
+   "prediction": "Last week",
+   "tax": "temporal_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "When did James depart for his trip to Canada?",
+   "category": 2,
+   "gold": "July 11, 2022",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "When did Evan's son fall off his bike?",
+   "category": 2,
+   "gold": "Thursday before December 17, 2023.",
+   "prediction": "12 December 2023",
+   "tax": "temporal_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "When did James adopt Ned?",
+   "category": 2,
+   "gold": "first week of April 2022",
+   "prediction": "Last week before April 12, 2022",
+   "tax": "temporal_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "When did Nate get purple hair?",
+   "category": 2,
+   "gold": "The week before 15April, 2022.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "When did Audrey's positive reinforcement training course for dogs take place?",
+   "category": 2,
+   "gold": "June, 2023",
+   "prediction": "May 2023",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "How many pets will Andrew have, as of December 2023?",
+   "category": 2,
+   "gold": "three",
+   "prediction": "Andrew will have two pets: Toby and Scout.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/3"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What significant event happened in Sam's life towards the end of summer 2023?",
+   "category": 2,
+   "gold": "He fell in love with a Canadian woman",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "When did John and his gaming friends organize the charity tournament?",
+   "category": 2,
+   "gold": "On the night of October 30 to 31, 2022",
+   "prediction": "Saturday, 07 May 2022",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "When did John resume playing drums in his adulthood?",
+   "category": 2,
+   "gold": "February 2022",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "When did Nate make vegan icecream and share it with a vegan diet group?",
+   "category": 2,
+   "gold": "The Friday before 24June, 2022.",
+   "prediction": "Last Friday",
+   "tax": "temporal_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "How long did it take for Joanna to finish writing her book?",
+   "category": 2,
+   "gold": "four months",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "2/2"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "When did Jolene have a mini-retreat to reflect on her career?",
+   "category": 2,
+   "gold": "Wednesday before 9 February, 2023",
+   "prediction": "01 February 2023",
+   "tax": "judge_strict_or_noise",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "When did John have his first firefighter call-out?",
+   "category": 2,
+   "gold": "The sunday before 3` July 2023",
+   "prediction": "23 July 2023",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "When did Deborah go for a bicycle ride with Anna?",
+   "category": 2,
+   "gold": "first week of April, 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "Where was James at on July 12, 2022?",
+   "category": 2,
+   "gold": "Toronto, Canada",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "How long has it been since Andrew adopted his first pet, as of November 2023?",
+   "category": 2,
+   "gold": "4 months",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "When did Evan and Sam decide to paint together?",
+   "category": 2,
+   "gold": "Saturday after 11 September, 2023.",
+   "prediction": "They planned to paint next Saturday, which was 14 October 2023.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "2/3"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "When do Jolene and her partner plan to complete the game \"Walking Dead\"?",
+   "category": 2,
+   "gold": "Saturday after 27 January, 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "When did Calvin's place get flooded in Tokyo?",
+   "category": 2,
+   "gold": "On a week before 16 May, 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "When is Nate hosting a gaming party?",
+   "category": 2,
+   "gold": "The weekend after 3June, 2022.",
+   "prediction": "The gaming party was hosted on 17 June 2022.",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "How long did John practice chess for before winning the chess tournament?",
+   "category": 2,
+   "gold": "nearly four months",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "3/3"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "Which city was Calvin at on October 3, 2023?",
+   "category": 2,
+   "gold": "Boston",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What day did Tim get into his study abroad program?",
+   "category": 2,
+   "gold": "Januarty 5, 2024",
+   "prediction": "Friday",
+   "tax": "temporal_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "What might John's financial status be?",
+   "category": 3,
+   "gold": "Middle-class or wealthy",
+   "prediction": "Experiencing financial strain due to car repair costs.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "What is the game with different colored cards that was John talking about with James?",
+   "category": 3,
+   "gold": "UNO",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "How often does Sam get health checkups?",
+   "category": 3,
+   "gold": "every three months",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "2/3"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What electronic device could Evan gift Sam to help him keep up with his fitness goals?",
+   "category": 3,
+   "gold": "fitness tracker",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What challenges does Sam face in his quest for a healthier lifestyle, and how does he address them?",
+   "category": 3,
+   "gold": "Sam faces challenges like maintaining motivation and making dietary changes. He addresses them by enrolling in cooking classes and seeking support from friends like Evan.",
+   "prediction": "Sam faces challenges with his weight, health issues, and lack of motivation, which he addresses by setting specific fitness goals, finding an exercise buddy, becoming a Weight Watchers coach, and trying to stay positive.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/4"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "In which state is the shelter from which James adopted the puppy?",
+   "category": 3,
+   "gold": "Connecticut.",
+   "prediction": "Stamford",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "Which meat does Audrey prefer eating more than others?",
+   "category": 3,
+   "gold": "chicken",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What state did Joanna visit in summer 2021?",
+   "category": 3,
+   "gold": "Indiana",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "Does Deborah live close to the beach or the mountains?",
+   "category": 3,
+   "gold": "beach",
+   "prediction": "Deborah practices yoga on the beach.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "In what country did Jolene's mother buy her the pendant?",
+   "category": 3,
+   "gold": "In France",
+   "prediction": "Paris",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "Would John be open to moving to another country?",
+   "category": 3,
+   "gold": "No, he has goals specifically in the U.S. like joining the military and running for office.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What would be a good hobby related to his travel dreams for Tim to pick up?",
+   "category": 3,
+   "gold": "Writing a travel blog.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/4"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What nickname does Nate use for Joanna?",
+   "category": 3,
+   "gold": "Jo",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "How many hikes has Joanna been on?",
+   "category": 3,
+   "gold": "Four",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/4"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "What is an indoor activity that Andrew would enjoy doing while make his dog happy?",
+   "category": 3,
+   "gold": "cook dog treats",
+   "prediction": "Puzzles, training, and hide-and-seek",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/2"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What could John do after his basketball career?",
+   "category": 3,
+   "gold": "become a basketball coach since he likes giving back and leadership",
+   "prediction": "Use his platform to make a positive difference, inspire others, and potentially start a foundation or do charity work.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/3"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "Is the friend who wrote Deborah the motivational quote no longer alive?",
+   "category": 3,
+   "gold": "likely yes",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "Does John live close to a beach or the mountains?",
+   "category": 3,
+   "gold": "beach",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What pets wouldn't cause any discomfort to Joanna?",
+   "category": 3,
+   "gold": "Hairless cats or pigs,since they don't have fur, which is one of the main causes of Joanna's allergy.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "Did James have a girlfriend during April 2022?",
+   "category": 3,
+   "gold": "Presumably not",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "What can Andrew potentially do to improve his stress and accomodate his living situation with his dogs?",
+   "category": 3,
+   "gold": "Change to a hybrid or remote job so he can move away from the city to the suburbs to have a larger living space and be closer to nature.",
+   "prediction": "Get some plants for his place or take a trip to the park on the weekends.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/3"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "Who is Anthony?",
+   "category": 3,
+   "gold": "likely John's friend, colleague or family",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "What is a career that Andrew could potentially pursue with his love for animals and nature?",
+   "category": 3,
+   "gold": "Park ranger or a similar position working for the National Park Services.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/4"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "What is something that Andrew could do to make birdwatching hobby to fit in his city schedule?",
+   "category": 3,
+   "gold": "Install a bird feeder outside where he can see the birds without going outdoors.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/4"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "Which US state did Jolene visit during her internship?",
+   "category": 3,
+   "gold": "Alaska",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What Console does Nate own?",
+   "category": 3,
+   "gold": "A Nintendo Switch; since the game \"Xenoblade 2\" is made for this console.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "Around which US holiday did Maria get into a car accident?",
+   "category": 3,
+   "gold": "Independence Day",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "What attributes describe John?",
+   "category": 3,
+   "gold": "Selfless, family-oriented, passionate, rational",
+   "prediction": "John is busy with work and family, values Maria's support, is running for office, tries to organize his time, is inspired by exercise, and cares about volunteering.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/4"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "What is the board game where you have to find the imposter that John mentions to James?",
+   "category": 3,
+   "gold": "Mafia",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What is a Star Wars book that Tim might enjoy?",
+   "category": 3,
+   "gold": "Star Wars: Jedi Apprentice by Judy Blundell and David Farland. It is a highly rated and immersive series about his favorite movies.",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "2/2"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What is John's favorite book series?",
+   "category": 4,
+   "gold": "Harry Potter",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What dish did Sam make on 18 August, 2023 that turned out flavorful?",
+   "category": 4,
+   "gold": "grilled dish with salmon and vegetables",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "How did Evan describe the process of creating the painting with the bird flying over it?",
+   "category": 4,
+   "gold": "embracing the creative process without restraint",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What advice did Evan give Sam about finding a passion?",
+   "category": 4,
+   "gold": "keep trying new things until something sparks excitement",
+   "prediction": "Find something that motivates you and makes you happy.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What kind of lighting does Nate's gaming room have?",
+   "category": 4,
+   "gold": "red and purple lighting",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-44",
+   "question": "What kind of flowers does Audrey have a tattoo of?",
+   "category": 4,
+   "gold": "sunflowers",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What dish did Nate make on 9 November, 2022?",
+   "category": 4,
+   "gold": "Homemade coconut ice cream",
+   "prediction": "Based on the conversation on November 9, 2022, Joanna mentions that a dish Nate made \"looks yummy,\" and Nate confirms it was a \"tough tournament\" day. However, the specific name of the dish Nate made on that day is not explicitly stated in the provided text, though he frequently makes coconut milk ice cream. The text does not confirm he made coconut milk ice cream specifically on November 9, 2022, only that Joanna commented on a dish he made.\n\nNot mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "What are the names of Jolene's snakes?",
+   "category": 4,
+   "gold": "Susie, Seraphim",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "What does John believe is important for children regarding veterans?",
+   "category": 4,
+   "gold": "Teaching them to respect and appreciate those who served",
+   "prediction": "Teaching them about veterans and their contributions",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "What projects is Jolene planning for next year?",
+   "category": 4,
+   "gold": "developing renewable energy finding ways to supply clean water to those with limited access",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "What did Jolene and Anna discuss while watching the sunset by the sea?",
+   "category": 4,
+   "gold": "They realized they inspire each other",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What does Nate feel he could do when out in cool places like Whispering Falls?",
+   "category": 4,
+   "gold": "write a whole movie",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "What did John suggest James practice before playing FIFA 23 together?",
+   "category": 4,
+   "gold": "Control with a gamepad and timing",
+   "prediction": "FIFA 23",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "What does Dave do when he feels his creativity is frozen?",
+   "category": 4,
+   "gold": "immerse himself in something he loves",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What did Joanna plan to do with the recipe Nate promised to share?",
+   "category": 4,
+   "gold": "make it for her family",
+   "prediction": "She planned to try it.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What did Evan share with Sam after their hiking trip?",
+   "category": 4,
+   "gold": "a photo of a man standing on a rock looking out over a valley",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-48",
+   "question": "What was one of Jolene's favorite games to play with her mom on the nintendo wii game system?",
+   "category": 4,
+   "gold": "Monster Hunter: World",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "Which activity helps Nate escape and stimulates his imagination?",
+   "category": 4,
+   "gold": "watching fantasy and sci-fi movies",
+   "prediction": "Playing video games",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "How does Calvin describe his music in relation to capturing feelings?",
+   "category": 4,
+   "gold": "Express himself and work through his emotions",
+   "prediction": "He tries to capture feelings by digging deeper into his music, inspired by people's struggles.",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What is Nate's favorite book series about?",
+   "category": 4,
+   "gold": "dragons",
+   "prediction": "Adventures, magic, and great characters",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What kind of films does Joanna enjoy?",
+   "category": 4,
+   "gold": "Dramas and emotionally-driven films",
+   "prediction": "Dramas, romcoms, and emotionally-driven films",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What kind of soup did John make recently?",
+   "category": 4,
+   "gold": "tasty soup with sage",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "2/2"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "What did John take away from visiting the veteran's hospital?",
+   "category": 4,
+   "gold": "appreciation for giving back",
+   "prediction": "It reminded him why he wanted to join the military.",
+   "tax": "reasoning_error",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "What does John appreciate about the veteran's hospital visit?",
+   "category": 4,
+   "gold": "the resilience of the veterans and their inspiring stories",
+   "prediction": "He appreciated the veterans' resilience, which filled him with hope and reminded him why he wanted to join the military.",
+   "tax": "incomplete_aggregation",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "What realization did the nightclub experience bring to Calvin?",
+   "category": 4,
+   "gold": "how much music means to him, it's like his passion and purpose",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What type of meal does John often cook using a slow cooker?",
+   "category": 4,
+   "gold": "honey garlic chicken with roasted veg",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "partial_hop_miss",
+   "ev_hit": "1/2"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "Why had Evan been going through a tough time lately?",
+   "category": 4,
+   "gold": "Lost their job due to downsizing",
+   "prediction": "Evan had been dealing with health issues and his son had a soccer accident.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "What did Maria plan to do later on the evening of 7 July, 2023?",
+   "category": 4,
+   "gold": "have dinner with friends from the gym",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "false_abstention",
+   "ev_hit": "1/1"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What activity did Tim do after reading the stories about the Himalayan trek?",
+   "category": 4,
+   "gold": "visited a travel agency",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What electronics issue has been frustrating Sam lately?",
+   "category": 4,
+   "gold": "malfunctioning navigation app on the new phone",
+   "prediction": "Not mentioned in the conversation.",
+   "tax": "total_retrieval_miss",
+   "ev_hit": "0/1"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What does Joanna rely on for cheer and joy?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Writing, hanging out with friends, and her stuffed animal Tilly",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "Which language is John learning?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Spanish",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What two main ingredients are part of the dessert Nate shared a photo of with blueberries, coconut milk, and a gluten-free crust?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Blueberries and coconut milk",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "Which activity helps Nate escape and numbs his mind?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Playing video games",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "What type of art has Dave been getting into lately?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Photography",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "Which part of Tokyo is described as Tokyo's Times Square by Dave?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Shibuya Crossing",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-41",
+   "question": "What cause did the 5K charity run organized by Maria support?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "A homeless shelter",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "Will there be a background check required to volunteer with the organization James volunteered for?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "No, James stated that no interview is required, only that one needs to be friendly, polite, and have a desire to help.",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What was Tims's reaction to sealing the deal with the beverage company?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Tim congratulated John.",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What passion does John mention connects him with people from all over the world?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "basketball",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "What gives Calvin a sense of achievement and purpose?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Music",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "What is Max good at doing according to John?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Catching frisbees in mid-air",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "What did John recently start learning in addition to being part of a travel club and working on studies?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "The question contains a false premise: it was Tim, not John, who joined a travel club and was working on studies.",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-49",
+   "question": "What habit is Evan trying to change in terms of diet?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Evan is trying to cut down on sugary snacks and eat more veggies and fruit.",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-43",
+   "question": "Why did John's teammates sign the football they gave him?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "To show their friendship and appreciation.",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-50",
+   "question": "What new item did Calvin buy recently?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "A new Ferrari",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-47",
+   "question": "How did James relax in his free time on 9 July, 2022?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "surfing",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  },
+  {
+   "conv_id": "conv-42",
+   "question": "What is Joanna's favorite movie trilogy?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "The Lord of the Rings Trilogy",
+   "tax": "abstention_failure",
+   "ev_hit": "0/0"
+  }
+ ]
+}

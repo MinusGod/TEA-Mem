@@ -1,0 +1,150 @@
+{
+ "rag": {
+  "temporal": {
+   "n": 257,
+   "all_ev_hit": 62.6,
+   "any_ev_hit": 70.4,
+   "turn_recall": 66.8,
+   "cite_all": null
+  },
+  "overall_1_4": {
+   "n": 1301,
+   "all_ev_hit": 54.9,
+   "any_ev_hit": 68.2,
+   "turn_recall": 61.0,
+   "cite_all": null
+  },
+  "multi-hop": {
+   "n": 239,
+   "all_ev_hit": 15.1,
+   "any_ev_hit": 63.6,
+   "turn_recall": 36.4,
+   "cite_all": null
+  },
+  "open-domain": {
+   "n": 78,
+   "all_ev_hit": 23.1,
+   "any_ev_hit": 42.3,
+   "turn_recall": 31.2,
+   "cite_all": null
+  },
+  "single-hop": {
+   "n": 727,
+   "all_ev_hit": 68.6,
+   "any_ev_hit": 71.7,
+   "turn_recall": 70.2,
+   "cite_all": null
+  }
+ },
+ "sessionrag": {
+  "temporal": {
+   "n": 257,
+   "all_ev_hit": 64.6,
+   "any_ev_hit": 68.5,
+   "turn_recall": 66.8,
+   "cite_all": null
+  },
+  "overall_1_4": {
+   "n": 1301,
+   "all_ev_hit": 52.9,
+   "any_ev_hit": 65.6,
+   "turn_recall": 59.0,
+   "cite_all": null
+  },
+  "multi-hop": {
+   "n": 239,
+   "all_ev_hit": 15.5,
+   "any_ev_hit": 74.1,
+   "turn_recall": 43.5,
+   "cite_all": null
+  },
+  "open-domain": {
+   "n": 78,
+   "all_ev_hit": 28.2,
+   "any_ev_hit": 47.4,
+   "turn_recall": 36.9,
+   "cite_all": null
+  },
+  "single-hop": {
+   "n": 727,
+   "all_ev_hit": 63.7,
+   "any_ev_hit": 63.8,
+   "turn_recall": 63.8,
+   "cite_all": null
+  }
+ },
+ "teamem": {
+  "temporal": {
+   "n": 257,
+   "all_ev_hit": 86.4,
+   "any_ev_hit": 89.5,
+   "turn_recall": 87.9,
+   "cite_all": 98.4
+  },
+  "overall_1_4": {
+   "n": 1301,
+   "all_ev_hit": 76.6,
+   "any_ev_hit": 89.9,
+   "turn_recall": 83.3,
+   "cite_all": 93.6
+  },
+  "multi-hop": {
+   "n": 239,
+   "all_ev_hit": 32.6,
+   "any_ev_hit": 88.3,
+   "turn_recall": 61.5,
+   "cite_all": 84.9
+  },
+  "open-domain": {
+   "n": 78,
+   "all_ev_hit": 43.6,
+   "any_ev_hit": 66.7,
+   "turn_recall": 53.7,
+   "cite_all": 91.0
+  },
+  "single-hop": {
+   "n": 727,
+   "all_ev_hit": 91.1,
+   "any_ev_hit": 93.0,
+   "turn_recall": 92.0,
+   "cite_all": 95.0
+  }
+ },
+ "teamem_v4": {
+  "temporal": {
+   "n": 257,
+   "all_ev_hit": 88.3,
+   "any_ev_hit": 91.8,
+   "turn_recall": 90.0,
+   "cite_all": 98.1
+  },
+  "overall_1_4": {
+   "n": 1301,
+   "all_ev_hit": 78.6,
+   "any_ev_hit": 91.9,
+   "turn_recall": 85.3,
+   "cite_all": 94.1
+  },
+  "multi-hop": {
+   "n": 239,
+   "all_ev_hit": 33.1,
+   "any_ev_hit": 89.5,
+   "turn_recall": 62.4,
+   "cite_all": 84.1
+  },
+  "open-domain": {
+   "n": 78,
+   "all_ev_hit": 50.0,
+   "any_ev_hit": 73.1,
+   "turn_recall": 60.0,
+   "cite_all": 89.7
+  },
+  "single-hop": {
+   "n": 727,
+   "all_ev_hit": 93.3,
+   "any_ev_hit": 94.6,
+   "turn_recall": 93.9,
+   "cite_all": 96.4
+  }
+ }
+}

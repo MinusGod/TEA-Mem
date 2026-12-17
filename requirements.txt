@@ -1,0 +1,7 @@
+# Core runtime & evaluation
+httpx>=0.27.0
+numpy>=1.24.0
+matplotlib>=3.8.0
+
+# Optional: required only for Hybrid / Dense retrieval (--retriever hybrid|dense)
+sentence-transformers>=2.7.0

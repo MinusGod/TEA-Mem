@@ -1,0 +1,38 @@
+{
+ "rag": {
+  "bytype": {
+   "single-session-user": 0.8,
+   "single-session-assistant": 0.9,
+   "single-session-preference": 0.8,
+   "multi-session": 0.3,
+   "temporal-reasoning": 0.5,
+   "knowledge-update": 0.8
+  },
+  "overall": 0.6833333333333333,
+  "n": 60
+ },
+ "sessionrag": {
+  "bytype": {
+   "single-session-user": 0.9,
+   "single-session-assistant": 1.0,
+   "single-session-preference": 0.7,
+   "multi-session": 0.1,
+   "temporal-reasoning": 0.3,
+   "knowledge-update": 0.4
+  },
+  "overall": 0.5666666666666667,
+  "n": 60
+ },
+ "teamem_v4_q": {
+  "bytype": {
+   "single-session-user": 0.9,
+   "single-session-assistant": 1.0,
+   "single-session-preference": 0.7,
+   "multi-session": 0.7,
+   "temporal-reasoning": 0.7,
+   "knowledge-update": 0.9
+  },
+  "overall": 0.8166666666666667,
+  "n": 60
+ }
+}

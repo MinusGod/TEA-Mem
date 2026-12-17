@@ -1,0 +1,2072 @@
+{
+ "method": "memorybank",
+ "tag": "dev",
+ "build_tokens": 40380,
+ "query_llm_tokens": 0,
+ "records": [
+  {
+   "conv_id": "conv-26",
+   "question": "What does Melanie do with her family on hikes?",
+   "category": 1,
+   "gold": "Roast marshmallows, tell stories",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 771,
+   "answer_prompt_tokens": 1087,
+   "evidence": [
+    "D16:4",
+    "D10:12"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What activities does Melanie partake in?",
+   "category": 1,
+   "gold": "pottery, camping, painting, swimming",
+   "prediction": "Melanie partakes in pottery, painting, playing the violin and clarinet, running, camping, hiking, and visiting museums.",
+   "judge": false,
+   "f1": 0.3,
+   "ctx_words": 748,
+   "answer_prompt_tokens": 1060,
+   "evidence": [
+    "D5:4",
+    "D9:1",
+    "D1:12",
+    "D1:18"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What LGBTQ+ events has Caroline participated in?",
+   "category": 1,
+   "gold": "Pride parade, school speech, support group",
+   "prediction": "Caroline attended an LGBT pride event with her mentee, plans to host an LGBTQ art show, and volunteers at an LGBTQ+ youth center.",
+   "judge": false,
+   "f1": 0.06896551724137931,
+   "ctx_words": 746,
+   "answer_prompt_tokens": 1045,
+   "evidence": [
+    "D5:1",
+    "D8:17",
+    "D3:1",
+    "D1:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How many times has Melanie gone to the beach in 2023?",
+   "category": 1,
+   "gold": "2",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 771,
+   "answer_prompt_tokens": 1096,
+   "evidence": [
+    "D10:8",
+    "D6:16"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What are some changes Caroline has faced during her transition journey?",
+   "category": 1,
+   "gold": "Changes to her body, losing unsupportive friends",
+   "prediction": "Her social circle changed, with some friendships ending while remaining relationships became more genuine and supportive.",
+   "judge": true,
+   "f1": 0.08695652173913043,
+   "ctx_words": 796,
+   "answer_prompt_tokens": 1116,
+   "evidence": [
+    "D16:15",
+    "D11:14"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What events has Caroline participated in to help children?",
+   "category": 1,
+   "gold": "Mentoring program, school speech",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 767,
+   "answer_prompt_tokens": 1083,
+   "evidence": [
+    "D9:2",
+    "D3:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What symbols are important to Caroline?",
+   "category": 1,
+   "gold": "Rainbow flag, transgender symbol",
+   "prediction": "A rainbow flag mural and a stained glass window created for a local church.",
+   "judge": true,
+   "f1": 0.22222222222222224,
+   "ctx_words": 810,
+   "answer_prompt_tokens": 1127,
+   "evidence": [
+    "D14:15",
+    "D4:1"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Where has Melanie camped?",
+   "category": 1,
+   "gold": "beach, mountains, forest",
+   "prediction": "The Grand Canyon",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 802,
+   "answer_prompt_tokens": 1122,
+   "evidence": [
+    "D6:16",
+    "D4:6",
+    "D8:32"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What has Melanie painted?",
+   "category": 1,
+   "gold": "Horse, sunset, sunrise",
+   "prediction": "Two artworks inspired by sunsets and tranquility, as well as a horse painting.",
+   "judge": false,
+   "f1": 0.125,
+   "ctx_words": 785,
+   "answer_prompt_tokens": 1099,
+   "evidence": [
+    "D13:8",
+    "D8:6",
+    "D1:12"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What did Melanie paint recently?",
+   "category": 1,
+   "gold": "sunset",
+   "prediction": "A painting with her children",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 764,
+   "answer_prompt_tokens": 1075,
+   "evidence": [
+    "D8:6; D9:17"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What kind of art does Caroline make?",
+   "category": 1,
+   "gold": "abstract art",
+   "prediction": "Caroline makes paintings, drawings, and stained glass art.",
+   "judge": false,
+   "f1": 0.2,
+   "ctx_words": 791,
+   "answer_prompt_tokens": 1099,
+   "evidence": [
+    "D11:12",
+    "D11:8",
+    "D9:14"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What does Melanie do to destress?",
+   "category": 1,
+   "gold": "Running, pottery",
+   "prediction": "Running and outdoor activities like camping and hiking",
+   "judge": true,
+   "f1": 0.2,
+   "ctx_words": 802,
+   "answer_prompt_tokens": 1124,
+   "evidence": [
+    "D7:22",
+    "D5:4"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What book did Melanie read from Caroline's suggestion?",
+   "category": 1,
+   "gold": "\"Becoming Nicole\"",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 793,
+   "answer_prompt_tokens": 1119,
+   "evidence": [
+    "D7:11",
+    "D17:10"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "In what ways is Caroline participating in the LGBTQ community?",
+   "category": 1,
+   "gold": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+   "prediction": "Caroline attends support groups and pride parades, plans to attend a transgender conference, exhibits her art at LGBTQ shows, and is pursuing a career in counseling to support LGBTQ+ individuals.",
+   "judge": true,
+   "f1": 0.22727272727272724,
+   "ctx_words": 743,
+   "answer_prompt_tokens": 1050,
+   "evidence": [
+    "D10:3",
+    "D5:1",
+    "D9:12",
+    "D9:2"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What musical artists/bands has Melanie seen?",
+   "category": 1,
+   "gold": "Summer Sounds, Matt Patterson",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 802,
+   "answer_prompt_tokens": 1125,
+   "evidence": [
+    "D15:16",
+    "D11:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Caroline and Melanie go to a pride fesetival together?",
+   "category": 2,
+   "gold": "2022",
+   "prediction": "Last year",
+   "judge": true,
+   "f1": 0.0,
+   "ctx_words": 746,
+   "answer_prompt_tokens": 1049,
+   "evidence": [
+    "D12:15"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Caroline join a new activist group?",
+   "category": 2,
+   "gold": "The Tuesday before 20 July 2023",
+   "prediction": "The previous Tuesday",
+   "judge": true,
+   "f1": 0.4444444444444444,
+   "ctx_words": 757,
+   "answer_prompt_tokens": 1085,
+   "evidence": [
+    "D10:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Caroline meet up with her friends, family, and mentors?",
+   "category": 2,
+   "gold": "The week before 9 June 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.1818181818181818,
+   "ctx_words": 758,
+   "answer_prompt_tokens": 1069,
+   "evidence": [
+    "D3:11"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How long has Melanie been practicing art?",
+   "category": 2,
+   "gold": "Since 2016",
+   "prediction": "Seven years",
+   "judge": true,
+   "f1": 0.0,
+   "ctx_words": 791,
+   "answer_prompt_tokens": 1099,
+   "evidence": [
+    "D16:8"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Melanie go to the museum?",
+   "category": 2,
+   "gold": "5 July 2023",
+   "prediction": "Early July 2023",
+   "judge": true,
+   "f1": 0.6666666666666666,
+   "ctx_words": 797,
+   "answer_prompt_tokens": 1106,
+   "evidence": [
+    "D6:4"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How long ago was Caroline's 18th birthday?",
+   "category": 2,
+   "gold": "10 years ago",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 797,
+   "answer_prompt_tokens": 1129,
+   "evidence": [
+    "D4:5"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How long has Caroline had her current group of friends for?",
+   "category": 2,
+   "gold": "4 years",
+   "prediction": "Four years",
+   "judge": true,
+   "f1": 0.5,
+   "ctx_words": 779,
+   "answer_prompt_tokens": 1111,
+   "evidence": [
+    "D3:13"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Melanie go camping in July?",
+   "category": 2,
+   "gold": "two weekends before 17 July 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 779,
+   "answer_prompt_tokens": 1104,
+   "evidence": [
+    "D9:1"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Caroline give a speech at a school?",
+   "category": 2,
+   "gold": "The week before 9 June 2023",
+   "prediction": "On June 9, 2023",
+   "judge": false,
+   "f1": 0.6,
+   "ctx_words": 804,
+   "answer_prompt_tokens": 1132,
+   "evidence": [
+    "D3:1"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Melanie's friend adopt a child?",
+   "category": 2,
+   "gold": "2022",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 788,
+   "answer_prompt_tokens": 1108,
+   "evidence": [
+    "D17:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Caroline go to the LGBTQ support group?",
+   "category": 2,
+   "gold": "7 May 2023",
+   "prediction": "May 8, 2023",
+   "judge": false,
+   "f1": 0.6666666666666666,
+   "ctx_words": 753,
+   "answer_prompt_tokens": 1083,
+   "evidence": [
+    "D1:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Caroline attend a pride parade in August?",
+   "category": 2,
+   "gold": "The Friday before 14 August 2023",
+   "prediction": "14 August 2023",
+   "judge": false,
+   "f1": 0.6666666666666666,
+   "ctx_words": 754,
+   "answer_prompt_tokens": 1071,
+   "evidence": [
+    "D11:4"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Melanie go to the pottery workshop?",
+   "category": 2,
+   "gold": "The Friday before 15 July 2023",
+   "prediction": "Last Friday",
+   "judge": false,
+   "f1": 0.25,
+   "ctx_words": 777,
+   "answer_prompt_tokens": 1087,
+   "evidence": [
+    "D8:2"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Caroline apply to adoption agencies?",
+   "category": 2,
+   "gold": "The week of 23 August 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.1818181818181818,
+   "ctx_words": 830,
+   "answer_prompt_tokens": 1155,
+   "evidence": [
+    "D13:1"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "When did Melanie go camping in June?",
+   "category": 2,
+   "gold": "The week before 27 June 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.1818181818181818,
+   "ctx_words": 746,
+   "answer_prompt_tokens": 1064,
+   "evidence": [
+    "D4:8"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What would Caroline's political leaning likely be?",
+   "category": 3,
+   "gold": "Liberal",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 810,
+   "answer_prompt_tokens": 1129,
+   "evidence": [
+    "D12:1"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Would Melanie be considered a member of the LGBTQ community?",
+   "category": 3,
+   "gold": "Likely no, she does not refer to herself as part of it",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.11764705882352941,
+   "ctx_words": 754,
+   "answer_prompt_tokens": 1066,
+   "evidence": []
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Would Melanie be considered an ally to the transgender community?",
+   "category": 3,
+   "gold": "Yes, she is supportive",
+   "prediction": "Yes, as she values inclusivity, supports Caroline's art and advocacy, and is considering adoption.",
+   "judge": true,
+   "f1": 0.31578947368421056,
+   "ctx_words": 767,
+   "answer_prompt_tokens": 1069,
+   "evidence": []
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+   "category": 3,
+   "gold": "Likely no",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 744,
+   "answer_prompt_tokens": 1070,
+   "evidence": [
+    "D4:15",
+    "D3:5"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What fields would Caroline be likely to pursue in her educaton?",
+   "category": 3,
+   "gold": "Psychology, counseling certification",
+   "prediction": "Counseling or mental health",
+   "judge": true,
+   "f1": 0.28571428571428575,
+   "ctx_words": 770,
+   "answer_prompt_tokens": 1087,
+   "evidence": [
+    "D1:9",
+    "D1:11"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Would Caroline want to move back to her home country soon?",
+   "category": 3,
+   "gold": "No; she's in the process of adopting children.",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.2857142857142857,
+   "ctx_words": 818,
+   "answer_prompt_tokens": 1142,
+   "evidence": [
+    "D19:1",
+    "D19:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Would Caroline be considered religious?",
+   "category": 3,
+   "gold": "Somewhat, but not extremely religious",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.20000000000000004,
+   "ctx_words": 787,
+   "answer_prompt_tokens": 1104,
+   "evidence": [
+    "D14:19",
+    "D12:1"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Would Caroline pursue writing as a career option?",
+   "category": 3,
+   "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 746,
+   "answer_prompt_tokens": 1062,
+   "evidence": [
+    "D7:5",
+    "D7:9"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How did Melanie feel about her family after the accident?",
+   "category": 4,
+   "gold": "They are important and mean the world to her",
+   "prediction": "She appreciated her family's resilience and support.",
+   "judge": false,
+   "f1": 0.23529411764705882,
+   "ctx_words": 802,
+   "answer_prompt_tokens": 1127,
+   "evidence": [
+    "D18:5"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What is Caroline excited about in the adoption process?",
+   "category": 4,
+   "gold": "creating a family for kids who need one",
+   "prediction": "She is excited about providing a loving home to children in need.",
+   "judge": true,
+   "f1": 0.2,
+   "ctx_words": 830,
+   "answer_prompt_tokens": 1157,
+   "evidence": [
+    "D2:14"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What activity did Caroline used to do with her dad?",
+   "category": 4,
+   "gold": "Horseback riding",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 773,
+   "answer_prompt_tokens": 1086,
+   "evidence": [
+    "D13:7"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What was grandma's gift to Caroline?",
+   "category": 4,
+   "gold": "necklace",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 810,
+   "answer_prompt_tokens": 1128,
+   "evidence": [
+    "D4:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What does Melanie say running has been great for?",
+   "category": 4,
+   "gold": "Her mental health",
+   "prediction": "Managing stress and improving her mental health",
+   "judge": true,
+   "f1": 0.6,
+   "ctx_words": 786,
+   "answer_prompt_tokens": 1100,
+   "evidence": [
+    "D7:24"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What happened to Melanie's son on their road trip?",
+   "category": 4,
+   "gold": "He got into an accident",
+   "prediction": "He was involved in a car accident but fortunately escaped injury.",
+   "judge": true,
+   "f1": 0.25000000000000006,
+   "ctx_words": 741,
+   "answer_prompt_tokens": 1047,
+   "evidence": [
+    "D18:1"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+   "category": 4,
+   "gold": "An abstract painting with blue streaks on a wall.",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 804,
+   "answer_prompt_tokens": 1142,
+   "evidence": [
+    "D17:14"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Who performed at the concert at Melanie's daughter's birthday?",
+   "category": 4,
+   "gold": "Matt Patterson",
+   "prediction": "Matt Patterson",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 781,
+   "answer_prompt_tokens": 1103,
+   "evidence": [
+    "D11:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+   "category": 4,
+   "gold": "She wanted to catch the eye and make people smile.",
+   "prediction": "To serve as a creative outlet for self-expression and emotional comfort.",
+   "judge": false,
+   "f1": 0.1818181818181818,
+   "ctx_words": 745,
+   "answer_prompt_tokens": 1044,
+   "evidence": [
+    "D12:6"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Whose birthday did Melanie celebrate recently?",
+   "category": 4,
+   "gold": "Melanie's daughter",
+   "prediction": "Melanie's daughter",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 771,
+   "answer_prompt_tokens": 1095,
+   "evidence": [
+    "D11:1"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How did Melanie feel after the accident?",
+   "category": 4,
+   "gold": "Grateful and thankful for her family",
+   "prediction": "She felt appreciation for family resilience and support.",
+   "judge": true,
+   "f1": 0.42857142857142855,
+   "ctx_words": 802,
+   "answer_prompt_tokens": 1124,
+   "evidence": [
+    "D18:5"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What country is Caroline's grandma from?",
+   "category": 4,
+   "gold": "Sweden",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 804,
+   "answer_prompt_tokens": 1130,
+   "evidence": [
+    "D4:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What did the charity race raise awareness for?",
+   "category": 4,
+   "gold": "mental health",
+   "prediction": "mental health",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 279,
+   "answer_prompt_tokens": 474,
+   "evidence": [
+    "D2:2"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What book did Caroline recommend to Melanie?",
+   "category": 4,
+   "gold": "\"Becoming Nicole\"",
+   "prediction": "\"Becoming Nicole\"",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 793,
+   "answer_prompt_tokens": 1117,
+   "evidence": [
+    "D7:11"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What did Caroline find in her neighborhood during her walk?",
+   "category": 4,
+   "gold": "a rainbow sidewalk",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 818,
+   "answer_prompt_tokens": 1136,
+   "evidence": [
+    "D14:23"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What do sunflowers represent according to Caroline?",
+   "category": 4,
+   "gold": "warmth and happiness",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 810,
+   "answer_prompt_tokens": 1129,
+   "evidence": [
+    "D8:11"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Why are flowers important to Melanie?",
+   "category": 4,
+   "gold": "They remind her to appreciate the small moments and were a part of her wedding decor",
+   "prediction": "They remind her of the floral decor from her wedding day.",
+   "judge": true,
+   "f1": 0.5925925925925926,
+   "ctx_words": 815,
+   "answer_prompt_tokens": 1131,
+   "evidence": [
+    "D8:12"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What kind of place does Caroline want to create for people?",
+   "category": 4,
+   "gold": "a safe and inviting place for people to grow",
+   "prediction": "A safe, loving home",
+   "judge": false,
+   "f1": 0.30769230769230765,
+   "ctx_words": 810,
+   "answer_prompt_tokens": 1132,
+   "evidence": [
+    "D4:15"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What is Melanie's hand-painted bowl a reminder of?",
+   "category": 4,
+   "gold": "art and self-expression",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 744,
+   "answer_prompt_tokens": 1046,
+   "evidence": [
+    "D4:5"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What did Mel and her kids paint in their latest project in July 2023?",
+   "category": 4,
+   "gold": "a sunset with a palm tree",
+   "prediction": "Nature-inspired painting",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 781,
+   "answer_prompt_tokens": 1121,
+   "evidence": [
+    "D8:6"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Did Melanie make the black and white bowl in the photo?",
+   "category": 4,
+   "gold": "Yes",
+   "prediction": "Yes, Melanie crafted the black and white bowl in her new pottery class.",
+   "judge": true,
+   "f1": 0.14285714285714288,
+   "ctx_words": 730,
+   "answer_prompt_tokens": 1029,
+   "evidence": [
+    "D5:8"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How long has Melanie been creating art?",
+   "category": 4,
+   "gold": "7 years",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 787,
+   "answer_prompt_tokens": 1099,
+   "evidence": [
+    "D16:7"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What was Melanie's favorite book from her childhood?",
+   "category": 4,
+   "gold": "\"Charlotte's Web\"",
+   "prediction": "Charlotte's Web",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 806,
+   "answer_prompt_tokens": 1126,
+   "evidence": [
+    "D6:10"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Why did Caroline choose the adoption agency?",
+   "category": 4,
+   "gold": "because of their inclusivity and support for LGBTQ+ individuals",
+   "prediction": "She selected an agency that supports LGBTQ+ individuals, citing their inclusivity as a key factor.",
+   "judge": true,
+   "f1": 0.33333333333333337,
+   "ctx_words": 830,
+   "answer_prompt_tokens": 1155,
+   "evidence": [
+    "D2:12"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How did Melanie feel about her family supporting her?",
+   "category": 4,
+   "gold": "She appreciated them a lot",
+   "prediction": "She felt that her family's support provided strength and happiness, and she appreciated their resilience and reassurance during crises.",
+   "judge": true,
+   "f1": 0.16000000000000003,
+   "ctx_words": 781,
+   "answer_prompt_tokens": 1113,
+   "evidence": [
+    "D18:13"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What did Melanie make for a local church?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 801,
+   "answer_prompt_tokens": 1109,
+   "evidence": [
+    "D14:17"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What activity did Melanie used to do with her dad?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 773,
+   "answer_prompt_tokens": 1086,
+   "evidence": [
+    "D13:7"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What does Melanie's necklace symbolize?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 779,
+   "answer_prompt_tokens": 1083,
+   "evidence": [
+    "D4:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What motivated Melanie to pursue counseling?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 744,
+   "answer_prompt_tokens": 1058,
+   "evidence": [
+    "D4:15"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What does Caroline do to keep herself busy during her pottery break?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 811,
+   "answer_prompt_tokens": 1119,
+   "evidence": [
+    "D17:10"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How did Caroline feel while watching the meteor shower?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 769,
+   "answer_prompt_tokens": 1089,
+   "evidence": [
+    "D10:18"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How often does Caroline go to the beach with her kids?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 772,
+   "answer_prompt_tokens": 1092,
+   "evidence": [
+    "D10:10"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "How did Caroline feel about her family after the accident?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 802,
+   "answer_prompt_tokens": 1127,
+   "evidence": [
+    "D18:5"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Where did Oscar hide his bone once?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 291,
+   "answer_prompt_tokens": 495,
+   "evidence": [
+    "D13:6"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What is Caroline's reason for getting into running?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 813,
+   "answer_prompt_tokens": 1145,
+   "evidence": [
+    "D7:21"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What kind of place does Melanie want to create for people?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 802,
+   "answer_prompt_tokens": 1128,
+   "evidence": [
+    "D4:15"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What was grandpa's gift to Caroline?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 810,
+   "answer_prompt_tokens": 1129,
+   "evidence": [
+    "D4:3"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What inspired Caroline's sculpture for the art show?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 777,
+   "answer_prompt_tokens": 1085,
+   "evidence": [
+    "D9:16"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "Who is Caroline a fan of in terms of modern music?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Sara Bareilles",
+   "judge": false,
+   "f1": null,
+   "ctx_words": 797,
+   "answer_prompt_tokens": 1128,
+   "evidence": [
+    "D15:28"
+   ]
+  },
+  {
+   "conv_id": "conv-26",
+   "question": "What did Caroline do after the road trip to relax?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 774,
+   "answer_prompt_tokens": 1084,
+   "evidence": [
+    "D18:17"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What does Jon's dance studio offer?",
+   "category": 1,
+   "gold": "one-on-one metoring and training to dancers,  workshops and classes to local schools and centers",
+   "prediction": "Regular classes, one-on-one mentoring, training for young dancers, and workshops for local schools.",
+   "judge": true,
+   "f1": 0.6451612903225806,
+   "ctx_words": 792,
+   "answer_prompt_tokens": 1097,
+   "evidence": [
+    "D13:7",
+    "D8:13"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Why did Gina decide to start her own clothing store?",
+   "category": 1,
+   "gold": "She always loved fashion trends and finding unique pieces and she lost her job so decided it was time to start her own business.",
+   "prediction": "She lost her job at DoorDash and wanted to take control of her destiny.",
+   "judge": true,
+   "f1": 0.3684210526315789,
+   "ctx_words": 819,
+   "answer_prompt_tokens": 1146,
+   "evidence": [
+    "D6:8",
+    "D1:3"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Which city have both Jean and John visited?",
+   "category": 1,
+   "gold": "Rome",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 345,
+   "answer_prompt_tokens": 555,
+   "evidence": [
+    "D2:5",
+    "D15:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Did Jon and Gina both participate in dance competitions?",
+   "category": 1,
+   "gold": "Yes",
+   "prediction": "Yes, Gina won first place at a regional competition at age fifteen, while Jon's dance crew was preparing to perform at a local festival.",
+   "judge": true,
+   "f1": 0.07692307692307693,
+   "ctx_words": 824,
+   "answer_prompt_tokens": 1144,
+   "evidence": [
+    "D1:14",
+    "D14:14",
+    "D1:16",
+    "D1:17",
+    "D9:10"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How did Gina promote her clothes store?",
+   "category": 1,
+   "gold": "worked with an artist to make unique fashion pieces, made limited-edition sweatshirts, got some new offers and promotions for online store, developed a video presentation showing how to style her pieces",
+   "prediction": "She used new promotions, collaborated with fashion influencers, increased advertising, and launched a new customer ordering website.",
+   "judge": false,
+   "f1": 0.24489795918367344,
+   "ctx_words": 833,
+   "answer_prompt_tokens": 1148,
+   "evidence": [
+    "D5:5",
+    "D16:3",
+    "D8:4",
+    "D13:4"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Which events has Jon participated in to promote his business venture?",
+   "category": 1,
+   "gold": "fair, networking events, dance competition",
+   "prediction": "He attended networking events and posted dance videos online.",
+   "judge": false,
+   "f1": 0.42857142857142855,
+   "ctx_words": 838,
+   "answer_prompt_tokens": 1163,
+   "evidence": [
+    "D10:1",
+    "D16:6",
+    "D8:4"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Which cities has Jon visited?",
+   "category": 1,
+   "gold": "Paris, Rome",
+   "prediction": "Rome and Paris",
+   "judge": true,
+   "f1": 0.8,
+   "ctx_words": 818,
+   "answer_prompt_tokens": 1136,
+   "evidence": [
+    "D2:4",
+    "D15:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Do Jon and Gina start businesses out of what they love?",
+   "category": 1,
+   "gold": "Yes",
+   "prediction": "Yes, Jon started a dance studio to pursue his passion for contemporary dance, and Gina launched a clothing store reflecting her love for fashion and dance.",
+   "judge": true,
+   "f1": 0.07407407407407407,
+   "ctx_words": 844,
+   "answer_prompt_tokens": 1167,
+   "evidence": [
+    "D1:4",
+    "D6:8"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What do Jon and Gina both have in common?",
+   "category": 1,
+   "gold": "They lost their jobs and decided to start their own businesses.",
+   "prediction": "They are both entrepreneurs who value resilience and share a passion for contemporary dance.",
+   "judge": false,
+   "f1": 0.16,
+   "ctx_words": 813,
+   "answer_prompt_tokens": 1133,
+   "evidence": [
+    "D1:2",
+    "D1:3",
+    "D1:4",
+    "D2:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What Jon thinks the ideal dance studio should look like?",
+   "category": 1,
+   "gold": "By the water, with natural light and Marley flooring",
+   "prediction": "A space that welcomes dancers of all ages and backgrounds.",
+   "judge": false,
+   "f1": 0.10526315789473685,
+   "ctx_words": 783,
+   "answer_prompt_tokens": 1099,
+   "evidence": [
+    "D1:20",
+    "D2:4",
+    "D2:8"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How long did it take for Jon to open his studio?",
+   "category": 1,
+   "gold": "six months",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 803,
+   "answer_prompt_tokens": 1126,
+   "evidence": [
+    "D1:2",
+    "D15:13"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Jon go to a fair to get more exposure for his dance studio?",
+   "category": 2,
+   "gold": "24 April, 2023",
+   "prediction": "April 25, 2023",
+   "judge": false,
+   "f1": 0.6666666666666666,
+   "ctx_words": 795,
+   "answer_prompt_tokens": 1125,
+   "evidence": [
+    "D10:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Jon start reading \"The Lean Startup\"?",
+   "category": 2,
+   "gold": "May, 2023",
+   "prediction": "By May 27, 2023",
+   "judge": true,
+   "f1": 0.6666666666666666,
+   "ctx_words": 806,
+   "answer_prompt_tokens": 1125,
+   "evidence": [
+    "D12:6"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Jon host a dance competition?",
+   "category": 2,
+   "gold": "May, 2023",
+   "prediction": "Next month",
+   "judge": true,
+   "f1": 0.0,
+   "ctx_words": 831,
+   "answer_prompt_tokens": 1145,
+   "evidence": [
+    "D8:13"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Gina open her online clothing store?",
+   "category": 2,
+   "gold": "16 March, 2023",
+   "prediction": "After losing her job at DoorDash",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 804,
+   "answer_prompt_tokens": 1128,
+   "evidence": [
+    "D6:6"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Gina develop a video presentation to teach how to style her fashion pieces? ",
+   "category": 2,
+   "gold": "June, 2023",
+   "prediction": "13 June 2023",
+   "judge": true,
+   "f1": 0.8,
+   "ctx_words": 806,
+   "answer_prompt_tokens": 1123,
+   "evidence": [
+    "D13:4"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Jon and Gina decide to collaborate to create dance content?",
+   "category": 2,
+   "gold": "21 July 2023",
+   "prediction": "During their conversation on 21 July 2023",
+   "judge": true,
+   "f1": 0.6,
+   "ctx_words": 786,
+   "answer_prompt_tokens": 1094,
+   "evidence": [
+    "D18:18"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Gina interview for a design internship?",
+   "category": 2,
+   "gold": "10 May, 2023",
+   "prediction": "The day before May 11, 2023",
+   "judge": true,
+   "f1": 0.4444444444444444,
+   "ctx_words": 789,
+   "answer_prompt_tokens": 1113,
+   "evidence": [
+    "D11:14"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Gina team up with a local artist for some cool designs?",
+   "category": 2,
+   "gold": "February, 2023",
+   "prediction": "February 8, 2023",
+   "judge": true,
+   "f1": 0.8,
+   "ctx_words": 880,
+   "answer_prompt_tokens": 1207,
+   "evidence": [
+    "D5:5"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Gina go to a dance class with a group of friends?",
+   "category": 2,
+   "gold": "21 July 2023",
+   "prediction": "The previous Friday",
+   "judge": true,
+   "f1": 0.0,
+   "ctx_words": 796,
+   "answer_prompt_tokens": 1123,
+   "evidence": [
+    "D19:6"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Gina start being recognized by fashion editors?",
+   "category": 2,
+   "gold": "July 2023",
+   "prediction": "Last week",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 816,
+   "answer_prompt_tokens": 1127,
+   "evidence": [
+    "D17:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When was Jon in Rome?",
+   "category": 2,
+   "gold": "June 2023",
+   "prediction": "Jon was in Rome in June 2023.",
+   "judge": true,
+   "f1": 0.4444444444444445,
+   "ctx_words": 793,
+   "answer_prompt_tokens": 1107,
+   "evidence": [
+    "D15:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When was Jon in Paris?",
+   "category": 2,
+   "gold": "28 January 2023",
+   "prediction": "January 29, 2023",
+   "judge": false,
+   "f1": 0.6666666666666666,
+   "ctx_words": 818,
+   "answer_prompt_tokens": 1136,
+   "evidence": [
+    "D2:4"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Jon start expanding his studio's social media presence?",
+   "category": 2,
+   "gold": "April, 2023",
+   "prediction": "By April 3, 2023",
+   "judge": true,
+   "f1": 0.6666666666666666,
+   "ctx_words": 828,
+   "answer_prompt_tokens": 1144,
+   "evidence": [
+    "D8:13"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Gina design a limited collection of hoodies?",
+   "category": 2,
+   "gold": "June 2023",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 798,
+   "answer_prompt_tokens": 1119,
+   "evidence": [
+    "D16:3"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "When did Gina launch an ad campaign for her store?",
+   "category": 2,
+   "gold": "29 January, 2023",
+   "prediction": "January 29, 2023",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 821,
+   "answer_prompt_tokens": 1131,
+   "evidence": [
+    "D2:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Jon say about Gina's progress with her store?",
+   "category": 4,
+   "gold": "hard work's paying off",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 797,
+   "answer_prompt_tokens": 1121,
+   "evidence": [
+    "D3:3"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What made Gina choose the furniture and decor for her store?",
+   "category": 4,
+   "gold": "personal style and customer comfort",
+   "prediction": "Her desire to create a cozy, inviting atmosphere with a glamorous aesthetic to enhance the customer experience.",
+   "judge": true,
+   "f1": 0.0909090909090909,
+   "ctx_words": 844,
+   "answer_prompt_tokens": 1163,
+   "evidence": [
+    "D3:6"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What is Jon working on opening?",
+   "category": 4,
+   "gold": "a dance studio",
+   "prediction": "A dance studio",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 824,
+   "answer_prompt_tokens": 1142,
+   "evidence": [
+    "D15:3"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Why did Jon shut down his bank account?",
+   "category": 4,
+   "gold": "for his business",
+   "prediction": "To support his business growth",
+   "judge": true,
+   "f1": 0.5,
+   "ctx_words": 831,
+   "answer_prompt_tokens": 1139,
+   "evidence": [
+    "D8:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How do Jon and Gina both like to destress?",
+   "category": 4,
+   "gold": "by dancing",
+   "prediction": "They both enjoy contemporary dance.",
+   "judge": true,
+   "f1": 0.0,
+   "ctx_words": 813,
+   "answer_prompt_tokens": 1134,
+   "evidence": [
+    "D1:7",
+    "D1:6"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Jon say about creating a special experience for customers?",
+   "category": 4,
+   "gold": "It's the key to making them feel welcome and coming back",
+   "prediction": "Jon expressed his goal to open a studio that welcomes dancers of all ages and backgrounds.",
+   "judge": false,
+   "f1": 0.14285714285714288,
+   "ctx_words": 809,
+   "answer_prompt_tokens": 1133,
+   "evidence": [
+    "D3:9"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What is Jon's attitude towards being part of the dance festival?",
+   "category": 4,
+   "gold": "Glad",
+   "prediction": "He felt deep fulfillment from the successful performance.",
+   "judge": true,
+   "f1": 0.0,
+   "ctx_words": 830,
+   "answer_prompt_tokens": 1165,
+   "evidence": [
+    "D1:28"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What is the general sentiment about the upcoming grand opening?",
+   "category": 4,
+   "gold": "excitement",
+   "prediction": "The general sentiment is enthusiastic and supportive, with Gina praising Jon's hard work and both friends planning to celebrate the milestone together.",
+   "judge": true,
+   "f1": 0.0,
+   "ctx_words": 424,
+   "answer_prompt_tokens": 654,
+   "evidence": [
+    "D15:18",
+    "D15:19"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What book is Jon currently reading?",
+   "category": 4,
+   "gold": "The Lean Startup",
+   "prediction": "The Lean Startup",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 807,
+   "answer_prompt_tokens": 1127,
+   "evidence": [
+    "D12:6"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How does Jon use the clipboard with a notepad attached to it?",
+   "category": 4,
+   "gold": "To set goals, track achievements, and find areas for improvement",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 813,
+   "answer_prompt_tokens": 1137,
+   "evidence": [
+    "D13:11"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How does Gina stay confident in her business?",
+   "category": 4,
+   "gold": "By reminding herself of her successes and progress, having a support system, and focusing on why she started",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 815,
+   "answer_prompt_tokens": 1135,
+   "evidence": [
+    "D10:8"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Jon take a trip to Rome for?",
+   "category": 4,
+   "gold": "To clear his mind",
+   "prediction": "To clear his mind while preparing for his business ventures",
+   "judge": true,
+   "f1": 0.5714285714285715,
+   "ctx_words": 785,
+   "answer_prompt_tokens": 1112,
+   "evidence": [
+    "D15:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Gina find for her clothing store on 1 February, 2023?",
+   "category": 4,
+   "gold": "The perfect spot for her store",
+   "prediction": "A wholesaler who approved her request",
+   "judge": false,
+   "f1": 0.16666666666666666,
+   "ctx_words": 830,
+   "answer_prompt_tokens": 1168,
+   "evidence": [
+    "D3:2"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How is Gina's store doing?",
+   "category": 4,
+   "gold": "The store is doing great.",
+   "prediction": "Her store is growing, with new promotions driving sales and a new customer ordering website recently launched.",
+   "judge": true,
+   "f1": 0.1818181818181818,
+   "ctx_words": 833,
+   "answer_prompt_tokens": 1147,
+   "evidence": [
+    "D4:2"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What was Gina's favorite dancing memory?",
+   "category": 4,
+   "gold": "Winning first place at a regionals dance competition",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 801,
+   "answer_prompt_tokens": 1125,
+   "evidence": [
+    "D1:17"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Gina want her customers to feel in her store?",
+   "category": 4,
+   "gold": "cozy and comfortable",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 833,
+   "answer_prompt_tokens": 1152,
+   "evidence": [
+    "D3:6",
+    "D3:8"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What is Jon's favorite style of dance?",
+   "category": 4,
+   "gold": "Contemporary",
+   "prediction": "Contemporary dance",
+   "judge": true,
+   "f1": 0.6666666666666666,
+   "ctx_words": 824,
+   "answer_prompt_tokens": 1143,
+   "evidence": [
+    "D1:8"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How does Gina describe the feeling that dance brings?",
+   "category": 4,
+   "gold": "magical",
+   "prediction": "A vital stress reliever and source of mental well-being",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 811,
+   "answer_prompt_tokens": 1123,
+   "evidence": [
+    "D15:8"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What does Jon's dance make him?",
+   "category": 4,
+   "gold": "happy",
+   "prediction": "Happy",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 829,
+   "answer_prompt_tokens": 1148,
+   "evidence": [
+    "D9:5"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What kind of flooring is Jon looking for in his dance studio?",
+   "category": 4,
+   "gold": "Marley flooring",
+   "prediction": "Marley flooring",
+   "judge": true,
+   "f1": 1.0,
+   "ctx_words": 806,
+   "answer_prompt_tokens": 1135,
+   "evidence": [
+    "D2:8"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How does Jon feel about the opening night of his dance studio?",
+   "category": 4,
+   "gold": "excited",
+   "prediction": "He is enthusiastic and views it as a milestone to celebrate with Gina.",
+   "judge": true,
+   "f1": 0.0,
+   "ctx_words": 783,
+   "answer_prompt_tokens": 1101,
+   "evidence": [
+    "D15:7"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Why did Jon decide to start his dance studio?",
+   "category": 4,
+   "gold": "He lost his job and decided to start his own business to share his passion.",
+   "prediction": "To pursue his passion for contemporary dance and find a path to authenticity.",
+   "judge": false,
+   "f1": 0.3571428571428571,
+   "ctx_words": 803,
+   "answer_prompt_tokens": 1121,
+   "evidence": [
+    "D1:2",
+    "D1:4"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What does Jon plan to do at the grand opening of his dance studio?",
+   "category": 4,
+   "gold": "savor all the good vibes",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": false,
+   "f1": 0.20000000000000004,
+   "ctx_words": 768,
+   "answer_prompt_tokens": 1094,
+   "evidence": [
+    "D15:9"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Gina make a limited edition line of?",
+   "category": 4,
+   "gold": "Hoodies",
+   "prediction": "Unique pieces for her online clothing store",
+   "judge": false,
+   "f1": 0.0,
+   "ctx_words": 813,
+   "answer_prompt_tokens": 1133,
+   "evidence": [
+    "D16:3"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What plans does Jon have after receiving advice at the networking event?",
+   "category": 4,
+   "gold": "Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.",
+   "prediction": "He plans to refine his business pitch and develop an online platform to showcase the studio.",
+   "judge": true,
+   "f1": 0.5,
+   "ctx_words": 808,
+   "answer_prompt_tokens": 1131,
+   "evidence": [
+    "D18:10"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What temporary job did Gina take to cover expenses?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 832,
+   "answer_prompt_tokens": 1150,
+   "evidence": [
+    "D18:2"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What kind of professional experience did Jon get accepted for on May 23, 2023?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 814,
+   "answer_prompt_tokens": 1168,
+   "evidence": [
+    "D12:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "How does Gina use the clipboard with a notepad attached to it?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 813,
+   "answer_prompt_tokens": 1137,
+   "evidence": [
+    "D13:11"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Jon take a trip to Barcelona for?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 785,
+   "answer_prompt_tokens": 1112,
+   "evidence": [
+    "D15:1"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What was Jon's favorite dancing memory?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 800,
+   "answer_prompt_tokens": 1117,
+   "evidence": [
+    "D1:17"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What does Jon's tattoo symbolize?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 826,
+   "answer_prompt_tokens": 1143,
+   "evidence": [
+    "D5:15"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What made Jon choose the furniture and decor for his store?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 844,
+   "answer_prompt_tokens": 1163,
+   "evidence": [
+    "D3:6"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What kind of dance piece did Jon's team perform to win first place?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 818,
+   "answer_prompt_tokens": 1143,
+   "evidence": [
+    "D1:19"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Where is Gina's HR internship?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 787,
+   "answer_prompt_tokens": 1107,
+   "evidence": [
+    "D12:3"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What is Gina's attitude towards participating in the dance festival?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 830,
+   "answer_prompt_tokens": 1164,
+   "evidence": [
+    "D1:28"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Jon find for his clothing store on 1 February, 2023?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 826,
+   "answer_prompt_tokens": 1161,
+   "evidence": [
+    "D3:2"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What plans does Gina have after receiving advice at the networking event?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 808,
+   "answer_prompt_tokens": 1131,
+   "evidence": [
+    "D18:10"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What did Jon make a limited edition line of?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 813,
+   "answer_prompt_tokens": 1133,
+   "evidence": [
+    "D16:3"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "What temporary job did Jon take to cover expenses?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 832,
+   "answer_prompt_tokens": 1150,
+   "evidence": [
+    "D18:2"
+   ]
+  },
+  {
+   "conv_id": "conv-30",
+   "question": "Why did Jon combine his clothing business with dance?",
+   "category": 5,
+   "gold": "NOT_MENTIONED",
+   "prediction": "Not mentioned in the conversation.",
+   "judge": true,
+   "f1": null,
+   "ctx_words": 844,
+   "answer_prompt_tokens": 1167,
+   "evidence": [
+    "D8:8"
+   ]
+  }
+ ]
+}
